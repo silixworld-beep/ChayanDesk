@@ -2,7 +2,6 @@
 import { getCollection } from 'astro:content';
 import BaseLayout from '../../../layouts/BaseLayout.astro';
 import JobTable from '../../../components/JobTable.astro';
-import AdSlot from '../../../components/AdSlot.astro';
 import {
   formatVacancies,
   getSalaryTierFacets,
@@ -74,8 +73,6 @@ const highestPaid = [...activeJobs]
       ))
     }
   </section>
-
-  <AdSlot variant="leaderboard" />
 
   <section aria-label="High Pay Scale Recruitment Highlights" class="mt-6 space-y-3">
     <div class="flex items-center justify-between gap-2">

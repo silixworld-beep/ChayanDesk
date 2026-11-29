@@ -2,7 +2,6 @@
 import { getCollection } from 'astro:content';
 import BaseLayout from '../../layouts/BaseLayout.astro';
 import Badge from '../../components/Badge.astro';
-import AdSlot from '../../components/AdSlot.astro';
 import OfficialShareActions from '../../components/OfficialShareActions.astro';
 import { SITE_CONFIG } from '../../config/site';
 import {
@@ -321,10 +320,7 @@ const jobPostingJsonLd: Record<string, unknown> = {
         </div>
       </section>
 
-      <!-- 3. Ad Slot (detail-mid) with generous buffer -->
-      <AdSlot variant="detail-mid" />
-
-      <!-- 4. Payscale & Posts Summary Box (Directly Above Eligibility Section) -->
+      <!-- 3. Payscale & Posts Summary Box (Directly Above Eligibility Section) -->
       <section
         aria-labelledby="salary-callout-heading"
         class="bg-active-bg border border-border-strong rounded-[3px] p-4 grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-3.5"
@@ -647,9 +643,6 @@ const jobPostingJsonLd: Record<string, unknown> = {
           }
         </ul>
       </div>
-
-      <!-- AdSlot separated safely below Related Active Jobs -->
-      <AdSlot variant="sidebar-sticky" />
     </aside>
   </div>
 </BaseLayout>

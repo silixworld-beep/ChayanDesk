@@ -1,7 +1,6 @@
 ---
 import { getCollection } from 'astro:content';
 import BaseLayout from '../../layouts/BaseLayout.astro';
-import AdSlot from '../../components/AdSlot.astro';
 import { formatDisplayDate } from '../../lib/jobs';
 
 const admissions = (await getCollection('admissions')).sort((a, b) =>
@@ -37,8 +36,6 @@ const admissions = (await getCollection('admissions')).sort((a, b) =>
       {admissions.length} Active Entrances
     </span>
   </header>
-
-  <AdSlot variant="leaderboard" />
 
   <div class="grid grid-cols-1 lg:grid-cols-[68fr_32fr] gap-5 items-start mt-4">
     <section aria-label="Admissions List" class="bg-surface border border-border-strong rounded-[3px] divide-y divide-border">
@@ -107,7 +104,6 @@ const admissions = (await getCollection('admissions')).sort((a, b) =>
           <a href="/guides" class="font-semibold text-accent hover:underline">Applicant Guides &rarr;</a>
         </div>
       </div>
-      <AdSlot variant="sidebar-sticky" />
     </aside>
   </div>
 </BaseLayout>

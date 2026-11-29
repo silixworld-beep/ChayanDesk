@@ -1,7 +1,6 @@
 ---
 import { getCollection, render } from 'astro:content';
 import BaseLayout from '../../layouts/BaseLayout.astro';
-import AdSlot from '../../components/AdSlot.astro';
 import { SITE_CONFIG } from '../../config/site';
 import { SITE_NAME, formatDisplayDate } from '../../lib/jobs';
 
@@ -108,8 +107,6 @@ const articleJsonLd = {
     >
       <Content />
     </div>
-
-    <AdSlot position="mid-article" className="my-4" />
 
     <footer class="pt-4 border-t border-border flex flex-col sm:flex-row sm:items-center justify-between gap-2 text-xs text-ink-secondary">
       <span>Prepared by {guide.data.author}</span>

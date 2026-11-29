@@ -3,7 +3,6 @@ import { getCollection } from 'astro:content';
 import BaseLayout from '../layouts/BaseLayout.astro';
 import JobTable from '../components/JobTable.astro';
 import Badge from '../components/Badge.astro';
-import AdSlot from '../components/AdSlot.astro';
 import {
   SALARY_TIERS,
   SITE_CONFIG,
@@ -342,10 +341,7 @@ const websiteJsonLd = {
     </div>
   </section>
 
-  <!-- 3. Ad Slot 1 (Leaderboard) -->
-  <AdSlot variant="leaderboard" />
-
-  <!-- 4. Primary Dual-Intent Workspace (68% Left / 32% Right) -->
+  <!-- 3. Primary Dual-Intent Workspace (68% Left / 32% Right) -->
   <div class="grid grid-cols-1 lg:grid-cols-[68fr_32fr] gap-5 items-start mt-2">
     <!-- Left (68%): Master Recruitment Stream -->
     <section aria-label="Master Recruitment Stream" class="min-w-0 space-y-3">
@@ -727,9 +723,6 @@ const websiteJsonLd = {
           </div>
         </div>
       </div>
-
-      <!-- Module 5: Sticky Sidebar Ad Slot -->
-      <AdSlot variant="sidebar-sticky" />
     </aside>
   </div>
 

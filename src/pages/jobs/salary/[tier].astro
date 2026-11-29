@@ -2,7 +2,6 @@
 import { getCollection } from 'astro:content';
 import BaseLayout from '../../../layouts/BaseLayout.astro';
 import JobTable from '../../../components/JobTable.astro';
-import AdSlot from '../../../components/AdSlot.astro';
 import {
   ALL_SALARY_TIER_META,
   type SalaryTierSlug,
@@ -139,8 +138,6 @@ const totalVacancies = activeJobs.reduce(
           }
         </ul>
       </div>
-
-      <AdSlot variant="sidebar-sticky" />
     </aside>
   </div>
 </BaseLayout>

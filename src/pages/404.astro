@@ -1,0 +1,35 @@
+---
+import BaseLayout from '../layouts/BaseLayout.astro';
+---
+
+<BaseLayout
+  title="Page Not Found (404)"
+  description="The requested page or recruitment notice could not be found on SarkariIndex."
+  canonicalPath="/404"
+>
+  <section class="max-w-xl mx-auto my-10 bg-surface border border-border-strong rounded-[3px] p-6 text-center space-y-3">
+    <div class="font-mono text-xs font-bold uppercase tracking-wider text-urgent-text">
+      404 — Not Found
+    </div>
+    <h1 class="text-xl font-bold text-navy m-0">
+      This page or notice is not available
+    </h1>
+    <p class="text-xs sm:text-sm text-ink-secondary m-0 leading-relaxed">
+      The link you followed may have been moved or expired. Browse the latest active government and PSU notifications below.
+    </p>
+    <div class="pt-2 flex flex-wrap items-center justify-center gap-2 text-xs">
+      <a
+        href="/"
+        class="px-3 py-1.5 bg-navy hover:bg-navy-hover text-white font-semibold rounded-[3px] no-underline"
+      >
+        Go to Homepage
+      </a>
+      <a
+        href="/jobs"
+        class="px-3 py-1.5 bg-canvas hover:bg-surface text-navy border border-border hover:border-navy font-semibold rounded-[3px] no-underline"
+      >
+        Browse Latest Jobs &rarr;
+      </a>
+    </div>
+  </section>
+</BaseLayout>

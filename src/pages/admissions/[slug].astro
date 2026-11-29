@@ -2,7 +2,6 @@
 import { getCollection } from 'astro:content';
 import BaseLayout from '../../layouts/BaseLayout.astro';
 import Badge from '../../components/Badge.astro';
-import AdSlot from '../../components/AdSlot.astro';
 import OfficialShareActions from '../../components/OfficialShareActions.astro';
 import { SITE_CONFIG } from '../../config/site';
 import {
@@ -240,10 +239,7 @@ function splitEligibilityPrefix(bullet: string): { prefix: string | null; rest: 
         </div>
       </section>
 
-      <!-- 3. Ad Slot (detail-mid) with generous buffer -->
-      <AdSlot variant="detail-mid" />
-
-      <!-- 4. Programme & Exam Callout Summary Box (Directly Above Eligibility Section) -->
+      <!-- 3. Programme & Exam Callout Summary Box (Directly Above Eligibility Section) -->
       <section
         aria-labelledby="admission-callout-heading"
         class="bg-active-bg border border-border-strong rounded-[3px] p-4 grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-3.5"
@@ -480,8 +476,6 @@ function splitEligibilityPrefix(bullet: string): { prefix: string | null; rest: 
           }
         </ul>
       </div>
-
-      <AdSlot variant="sidebar-sticky" />
     </aside>
   </div>
 </BaseLayout>
