@@ -1324,7 +1324,7 @@ def _get_client_for_secret(secret: str) -> Any:
 
         _GEMINI_CLIENT_CACHE[secret] = genai.Client(
             api_key=secret,
-            http_options=types.HttpOptions(timeout=45000),
+            http_options=types.HttpOptions(timeout=120000),
         )
     return _GEMINI_CLIENT_CACHE[secret]
 
@@ -1388,72 +1388,94 @@ def extract_with_gemini(
 
         saw_429_on_key = False
         saw_invalid_on_key = False
+        saw_transient_on_key = False
 
         for idx, candidate_model in enumerate(models_to_try):
-            try:
-                response = client_obj.models.generate_content(
-                    model=candidate_model,
-                    contents=contents,
-                    config=types.GenerateContentConfig(
-                        response_mime_type="application/json",
-                        response_schema=GeminiJobExtraction,
-                        temperature=0.1,
-                    ),
-                )
-                if key_id:
-                    tokens = int(getattr(getattr(response, "usage_metadata", None), "total_token_count", 0) or 0)
-                    record_key_success(key_id, tokens=tokens)
-                break
-            except Exception as exc:
-                last_exc = exc
-                err_msg = str(exc)
-                first_line = err_msg.splitlines()[0][:140]
-                is_auth_err = any(
-                    tok in err_msg for tok in ("API_KEY_INVALID", "API key not valid", "401", "403")
-                ) or ("400" in err_msg and "key" in err_msg.lower())
-                is_quota_err = "429" in err_msg or "RESOURCE_EXHAUSTED" in err_msg
-                is_transient = "503" in err_msg or "UNAVAILABLE" in err_msg
-
-                if is_auth_err:
-                    saw_invalid_on_key = True
-                    if key_id:
-                        mark_key_invalid(key_id, first_line)
-                    logger.warning("Gemini key '%s' rejected (%s); switching key if available.", key_label, first_line)
-                    push_admin_notification(
-                        "action_required",
-                        f"Gemini Key Invalid ({key_label})",
-                        f"Key '{key_label}' returned an auth error ({first_line}). Check keys at /keys.",
-                        action_tab="runner",
+            model_attempts = 2
+            for attempt in range(model_attempts):
+                try:
+                    response = client_obj.models.generate_content(
+                        model=candidate_model,
+                        contents=contents,
+                        config=types.GenerateContentConfig(
+                            response_mime_type="application/json",
+                            response_schema=GeminiJobExtraction,
+                            temperature=0.1,
+                        ),
                     )
-                    break
-
-                if is_quota_err:
-                    saw_429_on_key = True
                     if key_id:
-                        record_key_model_429(key_id, candidate_model, err_msg)
-                    if idx < len(models_to_try) - 1:
-                        logger.warning(
-                            "Key '%s' model '%s' hit 429 quota (%s); trying fallback '%s'.",
-                            key_label,
-                            candidate_model,
-                            first_line,
-                            models_to_try[idx + 1],
+                        tokens = int(getattr(getattr(response, "usage_metadata", None), "total_token_count", 0) or 0)
+                        record_key_success(key_id, tokens=tokens)
+                    break
+                except Exception as exc:
+                    last_exc = exc
+                    err_msg = str(exc)
+                    first_line = err_msg.splitlines()[0][:140] if err_msg else type(exc).__name__
+                    is_auth_err = any(
+                        tok in err_msg for tok in ("API_KEY_INVALID", "API key not valid", "401", "403")
+                    ) or ("400" in err_msg and "key" in err_msg.lower())
+                    is_quota_err = "429" in err_msg or "RESOURCE_EXHAUSTED" in err_msg
+                    is_transient = (
+                        isinstance(exc, (httpx.TimeoutException, httpx.TransportError, TimeoutError, ConnectionError))
+                        or any(
+                            tok in err_msg
+                            for tok in ("503", "504", "UNAVAILABLE", "DEADLINE_EXCEEDED", "WriteTimeout", "ReadTimeout", "timed out")
                         )
-                        time.sleep(1.2)
-                        continue
-                    break
-
-                if is_transient and idx < len(models_to_try) - 1:
-                    logger.warning(
-                        "Key '%s' model '%s' unavailable (%s); trying fallback '%s'.",
-                        key_label,
-                        candidate_model,
-                        first_line,
-                        models_to_try[idx + 1],
                     )
-                    time.sleep(1.5)
-                    continue
-                raise
+
+                    if is_auth_err:
+                        saw_invalid_on_key = True
+                        if key_id:
+                            mark_key_invalid(key_id, first_line)
+                        logger.warning("Gemini key '%s' rejected (%s); switching key if available.", key_label, first_line)
+                        push_admin_notification(
+                            "action_required",
+                            f"Gemini Key Invalid ({key_label})",
+                            f"Key '{key_label}' returned an auth error ({first_line}). Check keys at /keys.",
+                            action_tab="runner",
+                        )
+                        break
+
+                    if is_quota_err:
+                        saw_429_on_key = True
+                        if key_id:
+                            record_key_model_429(key_id, candidate_model, err_msg)
+                        if idx < len(models_to_try) - 1:
+                            logger.warning(
+                                "Key '%s' model '%s' hit 429 quota (%s); trying fallback '%s'.",
+                                key_label,
+                                candidate_model,
+                                first_line,
+                                models_to_try[idx + 1],
+                            )
+                            time.sleep(1.2)
+                        break
+
+                    if is_transient:
+                        saw_transient_on_key = True
+                        if attempt < model_attempts - 1:
+                            logger.warning(
+                                "Key '%s' model '%s' transient network/timeout error (%s); retrying once...",
+                                key_label,
+                                candidate_model,
+                                first_line,
+                            )
+                            time.sleep(2.5)
+                            continue
+                        if idx < len(models_to_try) - 1:
+                            logger.warning(
+                                "Key '%s' model '%s' unavailable (%s); trying fallback '%s'.",
+                                key_label,
+                                candidate_model,
+                                first_line,
+                                models_to_try[idx + 1],
+                            )
+                            time.sleep(1.5)
+                        break
+                    raise
+
+            if response is not None or saw_invalid_on_key or (saw_429_on_key and idx == len(models_to_try) - 1):
+                break
 
         if response is not None:
             break
@@ -1482,7 +1504,7 @@ def extract_with_gemini(
                 time.sleep(1.0)
                 continue
 
-        if key_idx < len(key_slots) - 1 and (saw_invalid_on_key or saw_429_on_key or (last_exc and ("503" in str(last_exc) or "UNAVAILABLE" in str(last_exc)))):
+        if key_idx < len(key_slots) - 1 and (saw_invalid_on_key or saw_429_on_key or saw_transient_on_key):
             continue
         break
 
@@ -2521,24 +2543,29 @@ def run_pipeline(args: argparse.Namespace) -> int:
             logger.error("An active Gemini API key is required to extract --pdf files.")
             write_last_run_report(args, exit_code=1, fatal_error="Active Gemini API key required for --pdf.")
             return 1
-        ok, outcome = process_local_pdf_item(
-            Path(args.pdf),
-            pending_items=pending_items,
-            seen_urls=seen_urls,
-            reserved_slugs=reserved_slugs,
-            genai_client=genai_client,
-            model_name=gemini_model,
-            today_utc=today_utc,
-            dry_run=args.dry_run,
-            pending_id=args.pending_id,
-            apply_url_override=args.apply_url,
-            pdf_url_override=args.pdf_url,
-            title_override=args.title,
-            org_override=args.org,
-            dept_override=args.dept,
-            delete_after_ingest=False,
-            stage=args.stage,
-        )
+        try:
+            ok, outcome = process_local_pdf_item(
+                Path(args.pdf),
+                pending_items=pending_items,
+                seen_urls=seen_urls,
+                reserved_slugs=reserved_slugs,
+                genai_client=genai_client,
+                model_name=gemini_model,
+                today_utc=today_utc,
+                dry_run=args.dry_run,
+                pending_id=args.pending_id,
+                apply_url_override=args.apply_url,
+                pdf_url_override=args.pdf_url,
+                title_override=args.title,
+                org_override=args.org,
+                dept_override=args.dept,
+                delete_after_ingest=False,
+                stage=args.stage,
+            )
+        except Exception as exc:
+            ok = False
+            outcome = f"{type(exc).__name__}: {str(exc).splitlines()[0][:180]}"
+            logger.error("Failed --pdf ingestion with exception: %s", outcome)
         stats.checked += 1
         if ok:
             stats.added += 1
@@ -2573,22 +2600,35 @@ def run_pipeline(args: argparse.Namespace) -> int:
     if INBOX_PDFS_DIR.exists() and active_gemini_keys:
         for inbox_pdf in sorted(INBOX_PDFS_DIR.glob("*.pdf")):
             stats.checked += 1
-            ok, outcome = process_local_pdf_item(
-                inbox_pdf,
-                pending_items=pending_items,
-                seen_urls=seen_urls,
-                reserved_slugs=reserved_slugs,
-                genai_client=genai_client,
-                model_name=gemini_model,
-                today_utc=today_utc,
-                dry_run=args.dry_run,
-                delete_after_ingest=True,
-                stage=args.stage,
-            )
+            try:
+                ok, outcome = process_local_pdf_item(
+                    inbox_pdf,
+                    pending_items=pending_items,
+                    seen_urls=seen_urls,
+                    reserved_slugs=reserved_slugs,
+                    genai_client=genai_client,
+                    model_name=gemini_model,
+                    today_utc=today_utc,
+                    dry_run=args.dry_run,
+                    delete_after_ingest=True,
+                    stage=args.stage,
+                )
+            except Exception as exc:
+                ok = False
+                outcome = f"{type(exc).__name__}: {str(exc).splitlines()[0][:180]}"
             if ok:
                 stats.added += 1
             else:
                 stats.failed += 1
+                failed_candidates.append(
+                    {
+                        "title": inbox_pdf.name,
+                        "url": f"inbox_pdfs/{inbox_pdf.name}",
+                        "source_id": "admin-pdf-upload",
+                        "state_code": "",
+                        "error": str(outcome).splitlines()[0][:180],
+                    }
+                )
                 logger.warning("Could not ingest inbox PDF '%s': %s", inbox_pdf.name, outcome)
 
     # 3) Crawl configured sources
