@@ -117,11 +117,12 @@
   "source_domain": "upanganwadibharti.in",
   "source_url": "https://upanganwadibharti.in/worker-v4/uploadOrder/ordercopy_1793788125_fe3d1005.pdf",
   "notification_code": "C-2380/Ji.Ka.Adhi./Aa.Ba. Saha./Vigyapti/2025-26",
-  "archived": false,
+  "archived": true,
   "salary_min": null,
   "salary_max": null,
   "pay_level": null,
   "salary_tier": "not-specified",
   "authority_type": "state",
-  "exam_group_id": null
+  "exam_group_id": null,
+  "archived_at": "2026-11-30T10:51:51Z"
 }

@@ -49,11 +49,12 @@
   "source_domain": "jkb.bank.in",
   "source_url": "https://jkb.bank.in/",
   "notification_code": "JKB/HR/Rectt/2026-493 & 494",
-  "archived": false,
+  "archived": true,
   "salary_min": null,
   "salary_max": null,
   "pay_level": null,
   "salary_tier": "not-specified",
   "authority_type": "psu-bank",
-  "exam_group_id": null
+  "exam_group_id": null,
+  "archived_at": "2026-11-30T10:51:51Z"
 }

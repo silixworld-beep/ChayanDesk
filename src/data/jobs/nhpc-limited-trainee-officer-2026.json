@@ -1,0 +1,120 @@
+{
+  "slug": "nhpc-limited-trainee-officer-2026",
+  "sarkariindex_url": "https://sarkariindex.pages.dev/jobs/nhpc-limited-trainee-officer-2026",
+  "title": "Trainee Officer",
+  "organization": "NHPC Limited",
+  "department": "Science & Defense Research",
+  "government_level": "central",
+  "state_name": null,
+  "location": "All India",
+  "qualification_level": "Post Graduate",
+  "total_vacancies": 44,
+  "salary_range": "Rs. 50,000-3%-1,60,000 (IDA)",
+  "salary_min": 50000,
+  "salary_max": 160000,
+  "pay_level": null,
+  "salary_tier": "45k-70k",
+  "authority_type": "central",
+  "exam_group_id": null,
+  "application_fee": "Rs. 600 plus applicable taxes (Total Rs. 708) for UR/EWS/OBC (NCL); Nil for SC/ST/Women/PwBD/Ex-servicemen",
+  "age_limit": "Maximum 30 years as on last date of application",
+  "important_dates": [
+    {
+      "label": "Release of Advertisement",
+      "date": "25 Nov 2026"
+    },
+    {
+      "label": "Online Application Opening",
+      "date": "27 Nov 2026"
+    },
+    {
+      "label": "Online Application Deadline",
+      "date": "26 Dec 2026"
+    }
+  ],
+  "application_deadline": "2026-12-26",
+  "posted_date": "2026-11-25",
+  "last_verified_at": "2026-11-30T10:55:54Z",
+  "summary": "NHPC Limited invites online applications from eligible candidates having valid UGC NET June-2026 or CLAT (PG)-2026 scores for recruitment to 44 vacancies of Trainee Officers in HR, PR, and Law disciplines. The selection process comprises valid exam scores, group discussions, and personal interviews. Selected candidates will be placed on a training scale with an attractive compensation package.",
+  "eligibility_bullets": [
+    "Trainee Officer (HR): Full-time regular two-year Post Graduate Degree/Diploma/Program in Management with HR specialization, or Masters in Social Work (PM&IR), or MHROD/MBA (HR) with minimum 60% marks, and valid UGC NET June-2026 score (Subject Code-55).",
+    "Trainee Officer (PR): Full-time regular two-year Post Graduate Degree/Diploma in Communication/Mass Communication/Journalism/Public Relations with minimum 60% marks, and valid UGC NET June-2026 score (Subject Code-63).",
+    "Trainee Officer (Law): Full-time regular Graduate Degree in Law (3-year LLB or 5-year integrated course) with minimum 60% marks, and valid CLAT (PG)-2026 score."
+  ],
+  "vacancy_breakdown": [
+    {
+      "category": "Trainee Officer (HR) (NHPC Vacancy)",
+      "vacancies": 25,
+      "eligibility": "Post Graduate Degree/Diploma/MBA in HR or MSW with 60% marks + UGC NET June-2026 (Subject Code-55)",
+      "notes": "UR: 14, EWS: 02, OBC: 07, SC: 02, ST: 0"
+    },
+    {
+      "category": "Trainee Officer (PR) (NHPC Vacancy)",
+      "vacancies": 2,
+      "eligibility": "PG Degree/Diploma in Communication/Journalism/PR with 60% marks + UGC NET June-2026 (Subject Code-63)",
+      "notes": "UR: 01, EWS: 0, OBC: 0, SC: 01, ST: 0"
+    },
+    {
+      "category": "Trainee Officer (Law) (NHPC Vacancy)",
+      "vacancies": 12,
+      "eligibility": "Graduate Degree in Law (3 or 5 years) with 60% marks + CLAT (PG)-2026",
+      "notes": "UR: 06, EWS: 01, OBC: 01, SC: 03, ST: 01"
+    },
+    {
+      "category": "Trainee Officer (Law) (NHDC Vacancy)",
+      "vacancies": 2,
+      "eligibility": "Graduate Degree in Law (3 or 5 years) with 60% marks + CLAT (PG)-2026",
+      "notes": "UR: 01, EWS: 0, OBC: 01, SC: 0, ST: 0"
+    },
+    {
+      "category": "Trainee Officer (HR) (PwBD Special Drive - NHPC Vacancy)",
+      "vacancies": 2,
+      "eligibility": "Identified PwBD categories with required HR qualification",
+      "notes": "Backlog and horizontal reservation included"
+    },
+    {
+      "category": "Trainee Officer (Law) (PwBD Special Drive - NHDC Vacancy)",
+      "vacancies": 1,
+      "eligibility": "Identified PwBD categories with required Law qualification",
+      "notes": "Backlog and horizontal reservation included"
+    }
+  ],
+  "how_to_apply_steps": [
+    "Log on to the official NHPC website at www.nhpcindia.com and click on the 'Career' section.",
+    "Carefully read all instructions and ensure eligibility before filling out the online application form.",
+    "Fill in the online application form with accurate details, including your valid UGC NET June-2026 or CLAT (PG)-2026 registration number.",
+    "Upload scanned copies of required certificates (PDF format, 100 to 400 KB each), passport-size color photograph (<50 KB), and signature (<25 KB).",
+    "Pay the non-refundable registration fee online if applicable (UR/EWS/OBC categories).",
+    "Submit the form and take a printout of the system-generated registration slip for future reference."
+  ],
+  "official_apply_url": "https://www.nhpcindia.com/",
+  "official_pdf_url": "https://www.nhpcindia.com/assests/pzi_public/job/details_1795585942_2973.pdf",
+  "important_links": [
+    {
+      "label": "Official Notification PDF",
+      "url": "https://www.nhpcindia.com/assests/pzi_public/job/details_1795585942_2973.pdf"
+    },
+    {
+      "label": "NHPC Official Website",
+      "url": "https://www.nhpcindia.com/"
+    },
+    {
+      "label": "NHDC Official Website",
+      "url": "https://www.nhdcindia.com/"
+    }
+  ],
+  "source_domain": "nhpcindia.com",
+  "source_url": "https://www.nhpcindia.com/assests/pzi_public/job/details_1795585942_2973.pdf",
+  "notification_code": "NH/Talent Acquisition/08/2026",
+  "fee_structure": [
+    {
+      "category": "UR / EWS / OBC (NCL)",
+      "amount": "Rs. 708 (Rs. 600 fee + applicable taxes)"
+    },
+    {
+      "category": "SC / ST / Women / PwBD / Ex-servicemen",
+      "amount": "Nil (Exempted)"
+    }
+  ],
+  "archived": false
+}

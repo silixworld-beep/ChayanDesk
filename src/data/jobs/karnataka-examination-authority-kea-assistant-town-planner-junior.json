@@ -97,7 +97,7 @@
       "amount": "Rs. 250"
     }
   ],
-  "archived": false,
+  "archived": true,
   "government_level": "state",
   "state_name": "Karnataka",
   "salary_min": 54175,
@@ -105,5 +105,6 @@
   "pay_level": null,
   "salary_tier": "45k-70k",
   "authority_type": "state",
-  "exam_group_id": null
+  "exam_group_id": null,
+  "archived_at": "2026-11-30T10:51:51Z"
 }

@@ -1,0 +1,139 @@
+{
+  "slug": "railway-recruitment-boards-rrbs-various-posts-of-isolated-categories",
+  "sarkariindex_url": "https://sarkariindex.pages.dev/jobs/railway-recruitment-boards-rrbs-various-posts-of-isolated-categories",
+  "title": "Various Posts of Isolated Categories",
+  "organization": "Railway Recruitment Boards (RRBs)",
+  "department": "Railways & Transport",
+  "government_level": "central",
+  "state_name": null,
+  "location": "All India",
+  "qualification_level": "Graduate",
+  "total_vacancies": 191,
+  "salary_range": "Pay Level 2 to 7 (Rs. 19,900 - Rs. 44,900)",
+  "salary_min": 19900,
+  "salary_max": 44900,
+  "pay_level": "Pay Level 2 To 7 (7th CPC)",
+  "salary_tier": "up-to-25k",
+  "authority_type": "central",
+  "exam_group_id": null,
+  "application_fee": "Rs. 500 for General/OBC (Rs. 400 refundable upon attending CBT); Rs. 250 for SC/ST/Ex-SM/PwBD/Female/Minorities/EBC (fully refundable)",
+  "age_limit": "18 to 40 years depending on the post as on 01.01.2027",
+  "important_dates": [
+    {
+      "label": "Date of Indicative Notice in Employment News",
+      "date": "24 Oct 2026"
+    },
+    {
+      "label": "Opening date of Online application",
+      "date": "5 Nov 2026"
+    },
+    {
+      "label": "Closing date for Submission of Online Application",
+      "date": "4 Dec 2026"
+    },
+    {
+      "label": "Last Date for Application fee payment",
+      "date": "6 Dec 2026"
+    },
+    {
+      "label": "Modification window for corrections",
+      "date": "07 Dec 2026 to 16 Dec 2026"
+    }
+  ],
+  "application_deadline": "2026-12-04",
+  "posted_date": "2026-11-05",
+  "last_verified_at": "2026-11-30T10:56:29Z",
+  "summary": "Railway Recruitment Boards (RRBs) has issued Centralised Employment Notification CEN No. 09/2026 for the recruitment of 191 vacancies across various isolated categories including Chief Law Assistant, Public Prosecutor, Senior Publicity Inspector, Junior Translator, and others. Eligible candidates may apply online through the official RRB application portal up to 4 December 2026. Selection involves a Computer Based Test (CBT), Translation Test where applicable, Document Verification, and Medical Examination.",
+  "eligibility_bullets": [
+    "Chief Law Assistant: Age 18-40 years, Pay Level 7",
+    "Public Prosecutor: Age 18-32 years, Pay Level 7",
+    "Senior Publicity Inspector: Age 18-33 years, Pay Level 6",
+    "Junior Translator / Hindi: Age 18-33 years, Pay Level 6",
+    "Staff and Welfare Inspector: Age 18-33 years, Pay Level 6",
+    "Scientific Assistant (Training): Age 18-35 years, Pay Level 6",
+    "Lab Assistant Gr. III (Chemist & Metallurgist): Age 18-30 years, Pay Level 2"
+  ],
+  "vacancy_breakdown": [
+    {
+      "category": "Chief Law Assistant",
+      "vacancies": 17,
+      "eligibility": "Pay Level 7",
+      "notes": "Medical Standard C1"
+    },
+    {
+      "category": "Public Prosecutor",
+      "vacancies": 21,
+      "eligibility": "Pay Level 7",
+      "notes": "Medical Standard C1"
+    },
+    {
+      "category": "Senior Publicity Inspector",
+      "vacancies": 8,
+      "eligibility": "Pay Level 6",
+      "notes": "Medical Standard C1"
+    },
+    {
+      "category": "Junior Translator / Hindi",
+      "vacancies": 79,
+      "eligibility": "Pay Level 6",
+      "notes": "Medical Standard C2"
+    },
+    {
+      "category": "Staff and Welfare Inspector",
+      "vacancies": 27,
+      "eligibility": "Pay Level 6",
+      "notes": "Medical Standard C1"
+    },
+    {
+      "category": "Scientific Assistant (Training)",
+      "vacancies": 3,
+      "eligibility": "Pay Level 6",
+      "notes": "Medical Standard B1"
+    },
+    {
+      "category": "Lab Assistant Gr. III (Chemist & Metallurgist)",
+      "vacancies": 36,
+      "eligibility": "Pay Level 2",
+      "notes": "Medical Standard B1"
+    }
+  ],
+  "how_to_apply_steps": [
+    "Visit the unified official RRB website or the direct application link at https://www.rrbapply.gov.in.",
+    "Click on 'Create an Account' and register using your valid mobile number and email ID, authenticating with Aadhaar or DigiLocker if possible.",
+    "Log in with your credentials, select a single RRB and indicate your preference for Railway Zones/PUs and posts.",
+    "Fill in all required personal and educational details accurately.",
+    "Upload a live captured photograph and scanned signature as per standard specifications.",
+    "Pay the prescribed application fee through online payment modes.",
+    "Submit the application form and save a final confirmation copy for future reference."
+  ],
+  "official_apply_url": "https://www.rrbapply.gov.in/",
+  "official_pdf_url": "https://www.rrbapply.gov.in/assets/forms/CEN_09_2026_IsolatedCategory.pdf",
+  "important_links": [
+    {
+      "label": "Unified Official RRB Website",
+      "url": "https://rrb.indianrailways.gov.in/"
+    },
+    {
+      "label": "Online Application Portal",
+      "url": "https://www.rrbapply.gov.in/"
+    },
+    {
+      "label": "Official Notification PDF",
+      "url": "https://www.rrbapply.gov.in/assets/forms/CEN_09_2026_IsolatedCategory.pdf"
+    }
+  ],
+  "source_domain": "rrbapply.gov.in",
+  "source_url": "https://www.rrbapply.gov.in/assets/forms/CEN_09_2026_IsolatedCategory.pdf",
+  "notification_code": "CEN No. 09/2026",
+  "fee_structure": [
+    {
+      "category": "For all candidates (except categories below)",
+      "amount": "Rs. 500 (Out of this, an amount of Rs. 400 shall be refunded duly deducting bank charges upon attending CBT)"
+    },
+    {
+      "category": "For SC / ST / Ex-Serviceman / PwBD / Female / Minorities / Economically Backward Class (EBC)",
+      "amount": "Rs. 250 (This fee will be refunded duly deducting bank charges upon attending CBT)"
+    }
+  ],
+  "archived": false
+}

@@ -54,11 +54,12 @@
       "amount": "Nil"
     }
   ],
-  "archived": false,
+  "archived": true,
   "salary_min": 67000,
   "salary_max": 80400,
   "pay_level": null,
   "salary_tier": "45k-70k",
   "authority_type": "central",
-  "exam_group_id": null
+  "exam_group_id": null,
+  "archived_at": "2026-11-30T10:51:51Z"
 }

@@ -2393,6 +2393,11 @@ def parse_args(argv: Optional[list[str]] = None) -> argparse.Namespace:
         help="Maximum unseen items to process per source.",
     )
     parser.add_argument(
+        "--ingest-inbox",
+        action="store_true",
+        help="Also extract PDFs waiting in inbox_pdfs/ (off by default unless explicitly requested).",
+    )
+    parser.add_argument(
         "--pdf",
         type=str,
         default=None,
@@ -2596,8 +2601,8 @@ def run_pipeline(args: argparse.Namespace) -> int:
         )
         return 0 if ok else 1
 
-    # 2) Auto-ingest any admin-uploaded PDFs placed in inbox_pdfs/
-    if INBOX_PDFS_DIR.exists() and active_gemini_keys:
+    # 2) Ingest admin-uploaded PDFs placed in inbox_pdfs/ only when --ingest-inbox is explicitly requested
+    if args.ingest_inbox and INBOX_PDFS_DIR.exists() and active_gemini_keys:
         for inbox_pdf in sorted(INBOX_PDFS_DIR.glob("*.pdf")):
             stats.checked += 1
             try:

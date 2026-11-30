@@ -44,11 +44,12 @@
   "source_domain": "uppsc.up.nic.in",
   "source_url": "https://uppsc.up.nic.in/Default.aspx",
   "notification_code": "A-4/E-1/2026",
-  "archived": false,
+  "archived": true,
   "salary_min": null,
   "salary_max": null,
   "pay_level": null,
   "salary_tier": "not-specified",
   "authority_type": "state",
-  "exam_group_id": null
+  "exam_group_id": null,
+  "archived_at": "2026-11-30T10:51:51Z"
 }

@@ -80,11 +80,12 @@
       "amount": "Rs. 55/- on return envelope"
     }
   ],
-  "archived": false,
+  "archived": true,
   "salary_min": 80000,
   "salary_max": 100000,
   "pay_level": null,
   "salary_tier": "70k-1l",
   "authority_type": "state",
-  "exam_group_id": null
+  "exam_group_id": null,
+  "archived_at": "2026-11-30T10:51:51Z"
 }

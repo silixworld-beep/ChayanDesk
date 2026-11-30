@@ -1,0 +1,89 @@
+{
+  "slug": "isro-sac-graduate-apprentice-technician-apprentice-and-trade-apprentice",
+  "sarkariindex_url": "https://sarkariindex.pages.dev/jobs/isro-sac-graduate-apprentice-technician-apprentice-and-trade-apprentice",
+  "title": "Graduate Apprentice, Technician Apprentice and Trade Apprentice",
+  "organization": "ISRO SAC",
+  "department": "Science & Defense Research",
+  "government_level": "central",
+  "state_name": null,
+  "location": "Ahmedabad",
+  "qualification_level": "Diploma / ITI",
+  "total_vacancies": null,
+  "salary_range": "₹10,560/- to ₹12,300/- per month",
+  "salary_min": 10560,
+  "salary_max": 12300,
+  "pay_level": null,
+  "salary_tier": "up-to-25k",
+  "authority_type": "central",
+  "exam_group_id": null,
+  "application_fee": "Nil",
+  "age_limit": "Minimum 18 years and maximum 28 years for post code 01 to 09; Minimum 18 years and maximum 35 years for post code 10 to 26 as on 02-12-2026.",
+  "important_dates": [
+    {
+      "label": "Online Registration Start Date",
+      "date": "11 Nov 2026"
+    },
+    {
+      "label": "Online Application Deadline",
+      "date": "2 Dec 2026"
+    }
+  ],
+  "application_deadline": "2026-12-02",
+  "posted_date": "2026-11-11",
+  "last_verified_at": "2026-11-30T10:56:23Z",
+  "summary": "Space Applications Centre (SAC), Ahmedabad invites online applications from eligible candidates for engagement as Graduate, Technician, and Trade Apprentices under the Apprentices Act 1961 for the financial year 2026-27. The training period is 12 months with a monthly stipend. Candidates who have passed their qualifying exam in or after December 2023 and satisfy regional requirements are eligible to apply.",
+  "eligibility_bullets": [
+    "Graduate Apprentice (Post Codes 01-09): B.E. / B.Tech. or equivalent / Graduation in respective field with minimum 60% marks from a recognized University/Board/Institute.",
+    "Technician Apprentice (Post Codes 10-14): Diploma in Engineering / Technology in respective field with first class from a recognized State Board of Technical Education.",
+    "Trade Apprentice (Post Codes 15-26): SSC/Matriculation/10th and ITI (NTC/STC) in the relevant trade from a recognized institute."
+  ],
+  "vacancy_breakdown": [
+    {
+      "category": "Graduate Apprentice",
+      "vacancies": null,
+      "eligibility": "B.E./B.Tech or Graduation in respective field with minimum 60% marks",
+      "notes": "Post Code 01 to 09"
+    },
+    {
+      "category": "Technician Apprentice",
+      "vacancies": null,
+      "eligibility": "Diploma in Engineering/Technology with first class",
+      "notes": "Post Code 10 to 14"
+    },
+    {
+      "category": "Trade Apprentice",
+      "vacancies": null,
+      "eligibility": "10th Pass and ITI (NTC/STC) in relevant trade",
+      "notes": "Post Code 15 to 26"
+    }
+  ],
+  "how_to_apply_steps": [
+    "Visit the official SAC website at https://www.sac.gov.in or https://careers.sac.gov.in.",
+    "Register using a valid e-mail ID and fill out the online application form with correct details.",
+    "Upload essential educational qualification certificates in .pdf format (maximum size 1MB).",
+    "Review the filled application carefully and click the SUBMIT button before the deadline.",
+    "Take a print-out of the application summary and preserve the 14-digit Online Registration Number for future reference."
+  ],
+  "official_apply_url": "https://www.sac.gov.in/",
+  "official_pdf_url": "https://www.sac.gov.in/file/career/Detailed%20Advertisement%20Apprentices%20FY%202026-27.pdf",
+  "important_links": [
+    {
+      "label": "Official Notification PDF",
+      "url": "https://www.sac.gov.in/file/career/Detailed%20Advertisement%20Apprentices%20FY%202026-27.pdf"
+    },
+    {
+      "label": "Careers Portal",
+      "url": "https://careers.sac.gov.in/"
+    }
+  ],
+  "source_domain": "sac.gov.in",
+  "source_url": "https://www.sac.gov.in/file/career/Detailed%20Advertisement%20Apprentices%20FY%202026-27.pdf",
+  "notification_code": "SAC: 03:2026",
+  "fee_structure": [
+    {
+      "category": "All Categories",
+      "amount": "Free (No application fee)"
+    }
+  ],
+  "archived": false
+}

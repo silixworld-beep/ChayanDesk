@@ -1,0 +1,108 @@
+{
+  "slug": "staff-selection-commission-grade-c-stenographers-limited-departmental",
+  "sarkariindex_url": "https://sarkariindex.pages.dev/jobs/staff-selection-commission-grade-c-stenographers-limited-departmental",
+  "title": "Grade ‘C’ Stenographers Limited Departmental Competitive Examination, 2026",
+  "organization": "Staff Selection Commission",
+  "department": "Civil Services & Administration",
+  "government_level": "central",
+  "state_name": null,
+  "location": "Delhi-NCR",
+  "qualification_level": "See Official Notification",
+  "total_vacancies": 320,
+  "salary_range": null,
+  "salary_min": null,
+  "salary_max": null,
+  "pay_level": null,
+  "salary_tier": "not-specified",
+  "authority_type": "central",
+  "exam_group_id": null,
+  "application_fee": null,
+  "age_limit": null,
+  "important_dates": [
+    {
+      "label": "Online Application Start Date",
+      "date": "17 Nov 2026"
+    },
+    {
+      "label": "Online Application Deadline",
+      "date": "8 Dec 2026"
+    },
+    {
+      "label": "Computer Based Examination Schedule",
+      "date": "Feb-Mar, 2027"
+    },
+    {
+      "label": "Last date for receipt of hard copy application (India)",
+      "date": "22 Dec 2026"
+    },
+    {
+      "label": "Last date for receipt of hard copy application (Abroad/A&N/Lakshadweep)",
+      "date": "29 Dec 2026"
+    }
+  ],
+  "application_deadline": "2026-12-08",
+  "posted_date": "2026-11-17",
+  "last_verified_at": "2026-11-30T10:56:08Z",
+  "summary": "The Staff Selection Commission (SSC) has announced the Grade ‘C’ Stenographers Limited Departmental Competitive Examination, 2026, for making additions to the Select List of Grade ‘C’ Stenographers across various Central Government Services/Cadres. A total of 320 tentative vacancies are available. The online application period is from November 17, 2026, to December 08, 2026, with the Computer Based Examination scheduled for February-March 2027.",
+  "eligibility_bullets": [
+    "Central Secretariat Stenographers Service (CSSS): Must be a regularly appointed Stenographer Grade ‘D’ with not less than six years’ approved service as Stenographer Grade ‘D’ as on 01.07.2026. If appointed through a competitive examination, the results should have been announced not less than six years before the crucial date, and the official should have rendered not less than five years’ approved and continuous service in that grade. Computer literacy is required.",
+    "Indian Foreign Service Branch(B) Stenographers Service: Must have rendered not less than six years approved service and successfully completed mandatory training programmes as prescribed by the Ministry of External Affairs as on 01.07.2026. Eligibility service is five years approved service for persons holding Stenographer Grade ‘D’ posts on a regular basis before the commencement of IFS Branch “B‟ Rules, 2017.",
+    "Armed Forces Headquarters Stenographers Service (AFHQ): Must have rendered not less than three years’ approved and continuous service in Grade ‘D’ of the Service as on 01.01.2026."
+  ],
+  "vacancy_breakdown": [
+    {
+      "category": "Central Secretariat Stenographers Service (DoPT)",
+      "vacancies": 287,
+      "eligibility": "Stenographer Grade ‘D’ with 6 years approved service (or 5 years if appointed via competitive exam) and computer literacy."
+    },
+    {
+      "category": "Railway Board Secretariat Stenographers Service (M/o Railways)",
+      "vacancies": 8,
+      "eligibility": "Refer to general eligibility conditions for Stenographer Grade ‘D’ with required service."
+    },
+    {
+      "category": "Armed Forces Headquarters Stenographers Service (AFHQ)",
+      "vacancies": 14,
+      "eligibility": "Stenographer Grade ‘D’ with 3 years approved and continuous service."
+    },
+    {
+      "category": "Indian Foreign Service Branch(B) Stenographers (M/o External Affairs)",
+      "vacancies": 8,
+      "eligibility": "Stenographer Grade ‘D’ with 6 years approved service and mandatory training (or 5 years if appointed before IFS Branch “B‟ Rules, 2017)."
+    },
+    {
+      "category": "Election Commission of India Stenographers Service (ECI)",
+      "vacancies": 1,
+      "eligibility": "Refer to general eligibility conditions for Stenographer Grade ‘D’ with required service.",
+      "notes": "Inclusion subject to resolution of Recruitment Rules."
+    },
+    {
+      "category": "Central Vigilance Commission (CVC)",
+      "vacancies": 2,
+      "eligibility": "Refer to general eligibility conditions for Stenographer Grade ‘D’ with required service.",
+      "notes": "Inclusion subject to resolution of Recruitment Rules."
+    }
+  ],
+  "how_to_apply_steps": [
+    "Candidates must generate a One Time Registration (OTR) on the new SSC website (https://ssc.gov.in) if they have not already done so.",
+    "Fill out the online application form on the SSC website (https://ssc.gov.in).",
+    "Capture a live photograph directly through the application module, ensuring good light, plain background, eye-level camera, full face within the rectangular area, and no cap, mask, or glasses.",
+    "Upload a scanned signature in JPEG format (10-20 KB, image dimension 6.0 cm x 2.0 cm).",
+    "Upload certified true copies of the first page of the Service Book and service particulars, both attested by the Head of Department or Head of Office.",
+    "Upload a Certificate of disability (if PwBD) and a Stenography Skill Test Exemption certificate (if applicable).",
+    "Submit only one application form; multiple applications may lead to rejection.",
+    "After online submission, print the application form and forward it along with necessary documents through the respective Service/Organisation/Cadre Controlling Authority to \"The Regional Director, Staff Selection Commission (Northern Region), Block No.12, C.G.O. Complex, Lodhi Road, New Delhi-110003\" by 22.12.2026 (for candidates in India) or by 29.12.2026 (for candidates residing abroad or in Andaman & Nicobar Islands and Lakshadweep)."
+  ],
+  "official_apply_url": "https://ssc.gov.in/",
+  "official_pdf_url": "https://ssc.gov.in/api/attachment/uploads/masterData/NoticeBoards/Notice_of_STENO-LDC_2026.pdf",
+  "important_links": [
+    {
+      "label": "Northern Regional Office Website",
+      "url": "https://sscnr.nic.in/"
+    }
+  ],
+  "source_domain": "ssc.gov.in",
+  "source_url": "https://ssc.gov.in/api/attachment/uploads/masterData/NoticeBoards/Notice_of_STENO-LDC_2026.pdf",
+  "notification_code": "4/12/2026-CONF-5",
+  "archived": false
+}

@@ -1,0 +1,108 @@
+{
+  "slug": "nhpc-limited-trainee-engineer-and-officer-2026",
+  "sarkariindex_url": "https://sarkariindex.pages.dev/jobs/nhpc-limited-trainee-engineer-and-officer-2026",
+  "title": "Trainee Engineer and Officer",
+  "organization": "NHPC Limited",
+  "department": "Science & Defense Research",
+  "government_level": "central",
+  "state_name": null,
+  "location": "All India",
+  "qualification_level": "Engineering (B.E./B.Tech)",
+  "total_vacancies": 47,
+  "salary_range": "Rs. 50,000-3%-1,60,000 (IDA)",
+  "salary_min": 50000,
+  "salary_max": 160000,
+  "pay_level": null,
+  "salary_tier": "45k-70k",
+  "authority_type": "central",
+  "exam_group_id": null,
+  "application_fee": "Rs. 600 plus applicable taxes (Rs. 708 total) for UR/EWS/OBC (NCL); SC/ST/Women/PwBD/Ex-servicemen are exempted.",
+  "age_limit": "Maximum 30 years as on last date of application, with applicable relaxations.",
+  "important_dates": [
+    {
+      "label": "Online Application Opening Date",
+      "date": "27 Nov 2026"
+    },
+    {
+      "label": "Online Application Closing Date",
+      "date": "26 Dec 2026"
+    }
+  ],
+  "application_deadline": "2026-12-26",
+  "posted_date": "2026-11-25",
+  "last_verified_at": "2026-11-30T10:55:54Z",
+  "summary": "NHPC Limited invites online applications from eligible candidates having a valid GATE-2026 score for recruitment to the posts of Trainee Engineer and Trainee Officer across various disciplines. Selection involves normalized GATE-2026 scores, Group Discussion, and Personal Interview. Selected candidates will undergo a one-year training period in the E2 pay scale before absorption.",
+  "eligibility_bullets": [
+    "Trainee Engineer (E&C): Full time regular Bachelor's Degree in Engineering/Technology/B.Sc (Engineering) in Electronics & Communication or AMIE with min 60% marks, and valid GATE-2026 score in EC.",
+    "Trainee Engineer/Officer (Environment): Full time regular B.E./B.Tech (Environmental Engineering) or M.Sc. (Environmental Science) with min 60% marks, and valid GATE-2026 score in ES.",
+    "Trainee Engineer/Officer (IT): Full time regular Bachelor's Degree in Engineering/Technology/B.Sc (Engineering) in IT/Computer Science/Computer Engineering or MCA with min 60% marks, and valid GATE-2026 score in CS.",
+    "Trainee Officer (Geology): Full time regular M.Sc. (Geology) or M.Tech. in Applied Geology with min 60% marks at Master's level and Maths or Physics at graduation level, along with valid GATE-2026 score in GG.",
+    "Trainee Officer (Geophysicist): Full time regular M.Tech./M.Sc (Tech) in Applied Geophysics/Exploration Geophysics/Geophysics with min 60% marks, and valid GATE-2026 score in GG."
+  ],
+  "vacancy_breakdown": [
+    {
+      "category": "TE (E&C)",
+      "vacancies": 11,
+      "eligibility": "B.E./B.Tech/B.Sc in Electronics & Communication + GATE EC",
+      "notes": "Includes 2 backlog vacancies"
+    },
+    {
+      "category": "TE/TO (Env)",
+      "vacancies": 10,
+      "eligibility": "B.E./B.Tech (Environmental) or M.Sc (Environmental Science) + GATE ES",
+      "notes": "Includes 2 backlog vacancies"
+    },
+    {
+      "category": "TE/TO (IT)",
+      "vacancies": 13,
+      "eligibility": "B.E./B.Tech in IT/Computer Science or MCA + GATE CS",
+      "notes": "Includes 2 backlog vacancies"
+    },
+    {
+      "category": "TO (Geology)",
+      "vacancies": 7,
+      "eligibility": "M.Sc (Geology) or M.Tech in Applied Geology + GATE GG"
+    },
+    {
+      "category": "TO (Geophysicist)",
+      "vacancies": 4,
+      "eligibility": "M.Tech/M.Sc (Tech) in Geophysics + GATE GG"
+    }
+  ],
+  "how_to_apply_steps": [
+    "Log on to the official NHPC website at www.nhpcindia.com and navigate to the Career section.",
+    "Read all detailed instructions and check eligibility criteria before applying.",
+    "Fill in the online application form with accurate personal, educational, and GATE-2026 registration details.",
+    "Upload scanned copies of required documents, passport-size photograph, and signature as per prescribed size and format guidelines.",
+    "Pay the non-refundable registration fee online if applicable based on category.",
+    "Submit the online application form and take a printout of the generated registration slip for future reference."
+  ],
+  "official_apply_url": "https://www.nhpcindia.com/",
+  "official_pdf_url": "https://www.nhpcindia.com/assests/pzi_public/job/details_1795586047_7633.pdf",
+  "important_links": [
+    {
+      "label": "Official Notification PDF",
+      "url": "https://www.nhpcindia.com/assests/pzi_public/job/details_1795586047_7633.pdf",
+      "added_at": "2026-11-25"
+    },
+    {
+      "label": "Official Website",
+      "url": "https://www.nhpcindia.com/",
+      "added_at": "2026-11-25"
+    }
+  ],
+  "source_domain": "nhpcindia.com",
+  "source_url": "https://www.nhpcindia.com/assests/pzi_public/job/details_1795586047_7633.pdf",
+  "notification_code": "NH/Talent Acquisition/09/2026",
+  "fee_structure": [
+    {
+      "category": "UR / EWS / OBC (NCL)",
+      "amount": "Rs. 600 plus applicable taxes (Rs. 708 total)"
+    },
+    {
+      "category": "SC / ST / Women / PwBD / Ex-servicemen",
+      "amount": "Nil (Exempted)"
+    }
+  ],
+  "archived": false
+}

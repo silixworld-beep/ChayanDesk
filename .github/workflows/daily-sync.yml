@@ -1,12 +1,7 @@
 name: Daily Government Jobs Sync
 
 on:
-  schedule:
-    - cron: '0 6 * * *'
   workflow_dispatch:
-  push:
-    paths:
-      - 'inbox_pdfs/*.pdf'
 
 permissions:
   contents: write

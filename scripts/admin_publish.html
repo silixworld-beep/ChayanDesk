@@ -1,0 +1,462 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Publish to Live Website — SarkariIndex Admin</title>
+    <style>
+      :root {
+        --canvas: #F8F9FA;
+        --surface: #FFFFFF;
+        --ink: #111827;
+        --ink-2: #4B5563;
+        --border: #E5E7EB;
+        --border-strong: #CBD5E1;
+        --accent: #1D4ED8;
+        --accent-hover: #1E40AF;
+        --urgent-text: #991B1B;
+        --urgent-bg: #FEF2F2;
+        --urgent-border: #FECACA;
+        --active-text: #065F46;
+        --active-bg: #ECFDF5;
+        --active-border: #A7F3D0;
+        --warn-text: #92400E;
+        --warn-bg: #FFFBEB;
+        --warn-border: #FDE68A;
+      }
+
+      *, *::before, *::after { box-sizing: border-box; }
+      body {
+        margin: 0;
+        font-family: system-ui, -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
+        background: var(--canvas);
+        color: var(--ink);
+        line-height: 1.5;
+        -webkit-font-smoothing: antialiased;
+      }
+      a { color: var(--accent); text-decoration: none; }
+      a:hover { text-decoration: underline; }
+      .mono { font-family: ui-monospace, SFMono-Regular, Menlo, Consolas, monospace; }
+      .tabular { font-variant-numeric: tabular-nums; }
+      .container { max-width: 1120px; margin: 0 auto; padding: 0 18px; }
+
+      .topbar {
+        background: var(--surface);
+        border-bottom: 1px solid var(--border-strong);
+        position: sticky;
+        top: 0;
+        z-index: 30;
+      }
+      .topbar-inner {
+        display: flex;
+        align-items: center;
+        justify-content: space-between;
+        padding: 12px 0;
+        gap: 12px;
+        flex-wrap: wrap;
+      }
+      .brand {
+        display: flex;
+        align-items: center;
+        gap: 10px;
+        font-weight: 700;
+        font-size: 16px;
+        color: var(--ink);
+      }
+      .brand-mark {
+        width: 28px;
+        height: 28px;
+        border: 1px solid var(--border-strong);
+        background: var(--canvas);
+        display: inline-flex;
+        align-items: center;
+        justify-content: center;
+        font-size: 12px;
+        font-weight: 700;
+        color: var(--accent);
+        border-radius: 3px;
+      }
+      .brand-sub { font-size: 11px; color: var(--ink-2); font-weight: 500; }
+      .top-actions { display: flex; align-items: center; gap: 8px; flex-wrap: wrap; }
+
+      main { padding: 20px 0 44px; display: flex; flex-direction: column; gap: 16px; }
+      .metrics-grid {
+        display: grid;
+        grid-template-columns: repeat(auto-fit, minmax(190px, 1fr));
+        gap: 12px;
+      }
+      .metric {
+        background: var(--surface);
+        border: 1px solid var(--border-strong);
+        border-radius: 3px;
+        padding: 12px 14px;
+      }
+      .metric-lbl { font-size: 11px; font-weight: 700; color: var(--ink-2); text-transform: uppercase; letter-spacing: 0.03em; }
+      .metric-val { font-size: 20px; font-weight: 700; color: var(--ink); margin-top: 2px; }
+
+      .card {
+        background: var(--surface);
+        border: 1px solid var(--border-strong);
+        border-radius: 3px;
+        overflow: hidden;
+      }
+      .card-head {
+        background: var(--canvas);
+        border-bottom: 1px solid var(--border-strong);
+        padding: 11px 16px;
+        display: flex;
+        align-items: center;
+        justify-content: space-between;
+        gap: 12px;
+        flex-wrap: wrap;
+      }
+      .card-title { margin: 0; font-size: 14px; font-weight: 700; color: var(--ink); }
+      .card-body { padding: 16px; display: flex; flex-direction: column; gap: 14px; }
+
+      label {
+        display: block;
+        font-size: 11px;
+        font-weight: 700;
+        color: var(--ink-2);
+        text-transform: uppercase;
+        letter-spacing: 0.03em;
+        margin-bottom: 4px;
+      }
+      input[type="text"], select {
+        width: 100%;
+        padding: 8px 10px;
+        border: 1px solid var(--border-strong);
+        border-radius: 3px;
+        font-size: 13px;
+        background: var(--surface);
+        color: var(--ink);
+      }
+      .form-row {
+        display: grid;
+        grid-template-columns: 1fr 1.6fr;
+        gap: 14px;
+      }
+      @media (max-width: 720px) { .form-row { grid-template-columns: 1fr; } }
+
+      .check-row {
+        display: inline-flex;
+        align-items: center;
+        gap: 8px;
+        font-size: 13px;
+        font-weight: 500;
+        text-transform: none;
+        color: var(--ink);
+        cursor: pointer;
+      }
+
+      .btn {
+        display: inline-flex;
+        align-items: center;
+        justify-content: center;
+        gap: 6px;
+        padding: 8px 14px;
+        border: 1px solid var(--border-strong);
+        border-radius: 3px;
+        background: var(--surface);
+        color: var(--ink);
+        font-size: 13px;
+        font-weight: 600;
+        cursor: pointer;
+        text-decoration: none;
+      }
+      .btn:hover { background: var(--canvas); text-decoration: none; }
+      .btn:disabled { opacity: 0.55; cursor: not-allowed; }
+      .btn-publish {
+        background: #065F46;
+        border-color: #065F46;
+        color: #FFFFFF;
+        padding: 10px 18px;
+        font-size: 14px;
+      }
+      .btn-publish:hover:not(:disabled) { background: #047857; border-color: #047857; }
+
+      .badge {
+        display: inline-flex;
+        align-items: center;
+        padding: 2px 8px;
+        border-radius: 3px;
+        font-size: 11px;
+        font-weight: 700;
+        border: 1px solid var(--border-strong);
+      }
+      .badge-ok { background: var(--active-bg); color: var(--active-text); border-color: var(--active-border); }
+      .badge-warn { background: var(--warn-bg); color: var(--warn-text); border-color: var(--warn-border); }
+      .badge-err { background: var(--urgent-bg); color: var(--urgent-text); border-color: var(--urgent-border); }
+
+      .file-list {
+        max-height: 220px;
+        overflow-y: auto;
+        border: 1px solid var(--border);
+        border-radius: 3px;
+        background: var(--canvas);
+        padding: 8px 12px;
+        font-size: 12px;
+      }
+      .file-row {
+        display: flex;
+        align-items: center;
+        gap: 10px;
+        padding: 4px 0;
+        border-bottom: 1px solid var(--border);
+      }
+      .file-row:last-child { border-bottom: none; }
+      .log-box {
+        background: #0F172A;
+        color: #E2E8F0;
+        font-family: ui-monospace, SFMono-Regular, Menlo, Consolas, monospace;
+        font-size: 12px;
+        line-height: 1.45;
+        padding: 12px;
+        border-radius: 3px;
+        height: 260px;
+        overflow-y: auto;
+        white-space: pre-wrap;
+        word-break: break-word;
+      }
+      .banner {
+        padding: 10px 14px;
+        border-radius: 3px;
+        border: 1px solid var(--border-strong);
+        font-size: 13px;
+        display: none;
+      }
+      .banner.show { display: block; }
+      .banner.ok { background: var(--active-bg); border-color: var(--active-border); color: var(--active-text); }
+      .banner.err { background: var(--urgent-bg); border-color: var(--urgent-border); color: var(--urgent-text); }
+    </style>
+  </head>
+  <body>
+    <header class="topbar">
+      <div class="container">
+        <div class="topbar-inner">
+          <div class="brand">
+            <span class="brand-mark mono">SI</span>
+            <div>
+              <div>SarkariIndex — Publish to Live Website</div>
+              <div class="brand-sub mono">Build Verification, Git Push &amp; Cloudflare Pages Trigger</div>
+            </div>
+          </div>
+          <div class="top-actions">
+            <a href="/" class="btn">&larr; Admin Control Center</a>
+            <a href="/keys" class="btn">Gemini Keys &amp; Limits &rarr;</a>
+            <a href="https://sarkariindex.pages.dev/" target="_blank" rel="noopener" class="btn">Visit Live Site &nearr;</a>
+          </div>
+        </div>
+      </div>
+    </header>
+
+    <main class="container">
+      <div id="publish-banner" class="banner"></div>
+
+      <section class="metrics-grid">
+        <div class="metric">
+          <div class="metric-lbl">Git Branch</div>
+          <div id="m-branch" class="metric-val mono">—</div>
+        </div>
+        <div class="metric">
+          <div class="metric-lbl">Pending Content Files (src/data)</div>
+          <div id="m-content-count" class="metric-val tabular">0</div>
+        </div>
+        <div class="metric">
+          <div class="metric-lbl">Other Workspace Changes</div>
+          <div id="m-other-count" class="metric-val tabular">0</div>
+        </div>
+        <div class="metric">
+          <div class="metric-lbl">Unpushed Commits</div>
+          <div id="m-ahead" class="metric-val tabular">0</div>
+        </div>
+      </section>
+
+      <section class="card">
+        <div class="card-head">
+          <h2 class="card-title">Publish Controls</h2>
+          <span id="remote-url-pill" class="mono" style="font-size:11px;color:var(--ink-2)">origin</span>
+        </div>
+        <div class="card-body">
+          <div class="form-row">
+            <div>
+              <label for="pub-scope">Publish Scope</label>
+              <select id="pub-scope">
+                <option value="content">Approved Jobs &amp; Admissions Only (src/data/jobs &amp; admissions)</option>
+                <option value="all">All Modified Files (Code, Config, Public &amp; Content)</option>
+              </select>
+            </div>
+            <div>
+              <label for="pub-message">Commit Message</label>
+              <input id="pub-message" type="text" placeholder="chore(content): publish recruitment updates" />
+            </div>
+          </div>
+
+          <label class="check-row">
+            <input id="pub-build" type="checkbox" checked />
+            Run <span class="mono">npx astro check &amp;&amp; npm run build</span> before pushing (recommended)
+          </label>
+
+          <div style="display:flex;align-items:center;gap:10px;flex-wrap:wrap;">
+            <button id="btn-publish-now" type="button" class="btn btn-publish">
+              Publish to Live Website
+            </button>
+            <button id="btn-refresh-pub" type="button" class="btn">
+              Refresh Status
+            </button>
+            <span id="pub-runner-badge" class="badge badge-ok">IDLE</span>
+          </div>
+
+          <div>
+            <label>Pending Changes Preview</label>
+            <div id="pending-files-list" class="file-list">
+              Checking workspace status...
+            </div>
+          </div>
+
+          <div>
+            <label>Publish Execution Log</label>
+            <div id="pub-log-box" class="log-box">Ready. Click "Publish to Live Website" to verify and push updates to GitHub (Cloudflare Pages deploys automatically after push).</div>
+          </div>
+        </div>
+      </section>
+    </main>
+
+    <script>
+      let pollTimer = null;
+      let wasPublishRunning = false;
+
+      function esc(v) {
+        return String(v ?? '')
+          .replace(/&/g, '&amp;')
+          .replace(/</g, '&lt;')
+          .replace(/>/g, '&gt;')
+          .replace(/"/g, '&quot;');
+      }
+
+      async function api(url, opts = {}) {
+        const res = await fetch(url, {
+          headers: { 'Content-Type': 'application/json' },
+          ...opts,
+        });
+        const data = await res.json();
+        if (!res.ok) throw new Error(data.error || `HTTP ${res.status}`);
+        return data;
+      }
+
+      function showBanner(text, isErr = false) {
+        const el = document.getElementById('publish-banner');
+        el.textContent = text;
+        el.className = `banner show ${isErr ? 'err' : 'ok'}`;
+      }
+
+      async function loadPublishStatus() {
+        try {
+          const st = await api('/api/publish/status');
+          document.getElementById('m-branch').textContent = st.branch || 'main';
+          document.getElementById('m-content-count').textContent = String((st.content_changes || []).length);
+          document.getElementById('m-other-count').textContent = String((st.other_changes || []).length);
+          document.getElementById('m-ahead').textContent = String(st.ahead || 0);
+          document.getElementById('remote-url-pill').textContent = st.remote_url || 'origin';
+
+          const msgInput = document.getElementById('pub-message');
+          if (!msgInput.value.trim()) {
+            const today = new Date().toISOString().slice(0, 10);
+            msgInput.value = `chore(content): publish recruitment updates (${today})`;
+          }
+
+          const allRows = [
+            ...(st.content_changes || []).map((f) => ({ ...f, group: 'CONTENT' })),
+            ...(st.other_changes || []).map((f) => ({ ...f, group: 'CODE/CONFIG' })),
+          ];
+          const box = document.getElementById('pending-files-list');
+          if (allRows.length === 0) {
+            box.innerHTML = st.ahead > 0
+              ? `<div style="color:var(--active-text);font-weight:600;">Working tree clean &mdash; ${st.ahead} committed change(s) ready to push to GitHub.</div>`
+              : '<div style="color:var(--ink-2);">Working tree clean &mdash; zero uncommitted changes.</div>';
+          } else {
+            box.innerHTML = allRows.map((item) => `
+              <div class="file-row">
+                <span class="badge ${item.group === 'CONTENT' ? 'badge-ok' : 'badge-warn'} mono">${esc(item.status || 'M')}</span>
+                <span class="mono" style="font-size:11px;color:var(--ink-2)">${esc(item.group)}</span>
+                <span class="mono" style="font-size:12px;">${esc(item.path)}</span>
+              </div>
+            `).join('');
+          }
+        } catch (err) {
+          showBanner(`Status error: ${err.message}`, true);
+        }
+      }
+
+      async function pollPublishStatus() {
+        try {
+          const r = await api('/api/run/status');
+          const btn = document.getElementById('btn-publish-now');
+          const badge = document.getElementById('pub-runner-badge');
+          const logBox = document.getElementById('pub-log-box');
+
+          btn.disabled = !!r.running;
+          if (r.running) {
+            badge.textContent = 'PUBLISHING...';
+            badge.className = 'badge badge-warn';
+          } else if (r.exit_code === 0) {
+            badge.textContent = 'IDLE / LAST OK';
+            badge.className = 'badge badge-ok';
+          } else if (r.exit_code !== null) {
+            badge.textContent = `FAILED (EXIT ${r.exit_code})`;
+            badge.className = 'badge badge-err';
+          } else {
+            badge.textContent = 'IDLE';
+            badge.className = 'badge badge-ok';
+          }
+
+          if (r.logs && r.logs.length > 0 && (r.task_name === 'publish_live' || r.running)) {
+            logBox.textContent = r.logs.join('\n');
+            logBox.scrollTop = logBox.scrollHeight;
+          }
+
+          if (wasPublishRunning && !r.running) {
+            await loadPublishStatus();
+            if (r.exit_code === 0) {
+              showBanner('Published to GitHub successfully! Cloudflare Pages will update https://sarkariindex.pages.dev/ automatically within ~1 minute.');
+            } else {
+              showBanner('Publish failed. Review the log below for details.', true);
+            }
+          }
+          wasPublishRunning = !!r.running;
+
+          if (r.running) {
+            if (!pollTimer) pollTimer = setInterval(pollPublishStatus, 1200);
+          } else if (pollTimer) {
+            clearInterval(pollTimer);
+            pollTimer = null;
+          }
+        } catch (_) {}
+      }
+
+      document.getElementById('btn-publish-now').addEventListener('click', async () => {
+        const scope = document.getElementById('pub-scope').value;
+        const message = document.getElementById('pub-message').value.trim();
+        const runBuild = document.getElementById('pub-build').checked;
+        document.getElementById('publish-banner').className = 'banner';
+
+        try {
+          await api('/api/publish', {
+            method: 'POST',
+            body: JSON.stringify({ scope, message, run_build: runBuild }),
+          });
+          document.getElementById('pub-log-box').textContent = 'Starting publish pipeline...';
+          wasPublishRunning = true;
+          pollPublishStatus();
+        } catch (err) {
+          showBanner(err.message, true);
+        }
+      });
+
+      document.getElementById('btn-refresh-pub').addEventListener('click', loadPublishStatus);
+
+      loadPublishStatus();
+      pollPublishStatus();
+    </script>
+  </body>
+</html>

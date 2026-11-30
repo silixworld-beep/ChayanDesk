@@ -1,0 +1,75 @@
+{
+  "slug": "defence-electronics-application-laboratory-deal-drdo-junior-research",
+  "sarkariindex_url": "https://sarkariindex.pages.dev/jobs/defence-electronics-application-laboratory-deal-drdo-junior-research",
+  "title": "Junior Research Fellow (JRF)",
+  "organization": "Defence Electronics Application Laboratory (DEAL), DRDO",
+  "department": "Science & Defense Research",
+  "government_level": "central",
+  "state_name": null,
+  "location": "Dehradun, Uttarakhand",
+  "qualification_level": "Engineering (B.E./B.Tech)",
+  "total_vacancies": 3,
+  "salary_range": "Rs. 37,000/- per month plus HRA",
+  "salary_min": 37000,
+  "salary_max": null,
+  "pay_level": null,
+  "salary_tier": "25k-45k",
+  "authority_type": "defence-police",
+  "exam_group_id": null,
+  "application_fee": "Free",
+  "age_limit": "Upper age limit is 28 years (relaxable by 5 years for SC/ST and 3 years for OBC candidates)",
+  "important_dates": [
+    {
+      "label": "Online Application Deadline",
+      "date": "27 Dec 2026"
+    }
+  ],
+  "application_deadline": "2026-12-27",
+  "posted_date": "2026-11-28",
+  "last_verified_at": "2026-11-30T11:13:34Z",
+  "summary": "Defence Electronics Application Laboratory (DEAL), a DRDO establishment under the Ministry of Defence, invites offline applications for the award of 3 Junior Research Fellow (JRF) positions in Computer Science and Physics disciplines. The assignment is temporary for a maximum duration of 2 years with a monthly stipend of Rs. 37,000/- plus HRA. Eligible candidates must send their duly filled application forms by post or courier within 30 days of the advertisement.",
+  "eligibility_bullets": [
+    "Computer Science Engineering: First Division Bachelor's Degree in Engineering or Technology in Computer Science & Engineering with valid GATE score (CS), OR First Division M.Tech in Computer Science with specialization in Post Quantum Cryptography/Quantum Computing.",
+    "Physics: First Division Master's Degree in Quantum Physics / Electro optics / Photonics with valid NET/SLET/GATE score, OR First Division Bachelor's Degree in ECE / Engineering Physics with valid GATE score (EC)."
+  ],
+  "vacancy_breakdown": [
+    {
+      "category": "Computer Science Engineering (CSE)",
+      "vacancies": 2,
+      "eligibility": "First Division B.E/B.Tech in CSE with valid GATE (CS) or M.Tech in CSE with Post Quantum Cryptography/Quantum Computing specialization"
+    },
+    {
+      "category": "Physics",
+      "vacancies": 1,
+      "eligibility": "First Division Master's in Quantum Physics/Electro optics/Photonics with NET/SLET/GATE or First Division B.E/B.Tech in ECE/Engineering Physics with valid GATE (EC)"
+    }
+  ],
+  "how_to_apply_steps": [
+    "Download the prescribed application format (Appendix-A) from the official website www.drdo.gov.in/drdo/careers.",
+    "Fill in all required details, affix a recent passport size photograph, and attach self-attested copies of essential documents (degrees, marksheets, GATE scorecard, ID proof, etc.).",
+    "Super-scribe the envelope clearly with \"Application for JRF\" and mention the specific \"Degree/Branch/Discipline\".",
+    "Send the completed application by Post/Courier to the Director, Defence Electronics Applications Laboratory (DEAL), DRDO, DEAL Campus, Raipur Road, Dehradun (Uttarakhand) – 248001 within 30 days of advertisement."
+  ],
+  "official_apply_url": "https://www.drdo.gov.in/",
+  "official_pdf_url": "https://www.drdo.gov.in/drdo/sites/default/files/vacancy/advtDEAL27112026.pdf",
+  "important_links": [
+    {
+      "label": "Official Notification PDF",
+      "url": "https://www.drdo.gov.in/drdo/sites/default/files/vacancy/advtDEAL27112026.pdf"
+    },
+    {
+      "label": "DRDO Careers Website",
+      "url": "https://www.drdo.gov.in/"
+    }
+  ],
+  "source_domain": "drdo.gov.in",
+  "source_url": "https://www.drdo.gov.in/drdo/sites/default/files/vacancy/advtDEAL27112026.pdf",
+  "notification_code": "DEAL/HRD/JRF-2026",
+  "fee_structure": [
+    {
+      "category": "All Categories",
+      "amount": "No Application Fee"
+    }
+  ],
+  "archived": false
+}

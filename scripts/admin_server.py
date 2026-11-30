@@ -69,6 +69,7 @@ from gemini_keys import (
 SCRIPTS_DIR = Path(__file__).resolve().parent
 ADMIN_UI_PATH = SCRIPTS_DIR / "admin_ui.html"
 ADMIN_KEYS_UI_PATH = SCRIPTS_DIR / "admin_keys.html"
+ADMIN_PUBLISH_UI_PATH = SCRIPTS_DIR / "admin_publish.html"
 ADMIN_STATE_PATH = SCRIPTS_DIR / "admin_state.json"
 MAX_UPLOAD_BYTES = 20 * 1024 * 1024
 
@@ -147,6 +148,8 @@ def load_admin_state() -> dict[str, Any]:
                 default_state["last_runner"] = data["last_runner"]
     except Exception:
         pass
+    default_state["scheduler"]["enabled"] = False
+    default_state["scheduler"]["next_run_at"] = None
     return default_state
 
 
@@ -470,6 +473,51 @@ def _get_admission_portal_options(sources_list: list[dict[str, Any]]) -> list[di
     return portals
 
 
+def _get_publish_status() -> dict[str, Any]:
+    """Inspect local Git branch, upstream ahead count, and modified workspace files."""
+    def _git(args: list[str]) -> tuple[int, str]:
+        proc = subprocess.run(
+            ["git", *args],
+            cwd=str(REPO_ROOT),
+            text=True,
+            encoding="utf-8",
+            errors="replace",
+            capture_output=True,
+        )
+        return proc.returncode, (proc.stdout or "").rstrip("\r\n")
+
+    rc_branch, branch = _git(["rev-parse", "--abbrev-ref", "HEAD"])
+    rc_remote, remote_url = _git(["remote", "get-url", "origin"])
+    ahead = 0
+    rc_ahead, ahead_txt = _git(["rev-list", "--count", "@{u}..HEAD"])
+    if rc_ahead == 0 and ahead_txt.strip().isdigit():
+        ahead = int(ahead_txt.strip())
+
+    rc_st, st_out = _git(["status", "--porcelain", "-uall"])
+    content_changes: list[dict[str, str]] = []
+    other_changes: list[dict[str, str]] = []
+    if rc_st == 0 and st_out:
+        for raw_line in st_out.splitlines():
+            if len(raw_line) < 4:
+                continue
+            code = raw_line[:2].strip() or "M"
+            rel_path = raw_line[3:].strip().strip('"')
+            item = {"status": code, "path": rel_path}
+            if rel_path.startswith("src/data/jobs/") or rel_path.startswith("src/data/admissions/"):
+                content_changes.append(item)
+            else:
+                other_changes.append(item)
+
+    return {
+        "branch": branch if rc_branch == 0 and branch else "main",
+        "remote_url": remote_url if rc_remote == 0 else "",
+        "ahead": ahead,
+        "content_changes": content_changes,
+        "other_changes": other_changes,
+        "live_url": "https://sarkariindex.pages.dev/",
+    }
+
+
 def _get_sanitized_keys_summary() -> dict[str, Any]:
     """Return masked Gemini key pool entries and aggregate daily metrics."""
     store = load_keys_store(seed_from_env=True)
@@ -716,6 +764,17 @@ class AdminHandler(BaseHTTPRequestHandler):
                 self._send_html(HTTPStatus.NOT_FOUND, "<h1>Missing scripts/admin_keys.html</h1>")
                 return
             self._send_html(HTTPStatus.OK, ADMIN_KEYS_UI_PATH.read_text(encoding="utf-8"))
+            return
+
+        if path in {"/publish", "/publish.html"}:
+            if not ADMIN_PUBLISH_UI_PATH.exists():
+                self._send_html(HTTPStatus.NOT_FOUND, "<h1>Missing scripts/admin_publish.html</h1>")
+                return
+            self._send_html(HTTPStatus.OK, ADMIN_PUBLISH_UI_PATH.read_text(encoding="utf-8"))
+            return
+
+        if path == "/api/publish/status":
+            self._send_json(HTTPStatus.OK, _get_publish_status())
             return
 
         if path == "/api/keys":
@@ -984,15 +1043,29 @@ class AdminHandler(BaseHTTPRequestHandler):
             self._send_json(HTTPStatus.OK if ok else HTTPStatus.CONFLICT, {"ok": ok, "message": msg})
             return
 
+        if path == "/api/publish":
+            scope = "all" if str(body.get("scope") or "content") == "all" else "content"
+            message = str(body.get("message") or "").strip()
+            run_build = bool(body.get("run_build", True))
+            cmd = [sys.executable, str(SCRIPTS_DIR / "publish_site.py"), "--scope", scope]
+            if message:
+                cmd.extend(["--message", message])
+            if run_build:
+                cmd.append("--build")
+            ok, msg = _launch_subprocess_task(
+                "publish_live",
+                cmd,
+                {"ASTRO_TELEMETRY_DISABLED": "1"},
+                run_params={"kind": "publish_live", "scope": scope, "run_build": run_build, "cmd": cmd},
+            )
+            self._send_json(HTTPStatus.OK if ok else HTTPStatus.CONFLICT, {"ok": ok, "message": msg})
+            return
+
         if path == "/api/scheduler":
             state = load_admin_state()
             sched = state["scheduler"]
-            sched["enabled"] = bool(body.get("enabled", sched.get("enabled", False)))
-            sched["interval_hours"] = max(1, int(body.get("interval_hours", sched.get("interval_hours", 12))))
-            sched["stage_for_review"] = bool(body.get("stage_for_review", sched.get("stage_for_review", True)))
-            sched["source"] = str(body.get("source", sched.get("source", "")))
-            sched["limit"] = max(1, int(body.get("limit", sched.get("limit", 15))))
-            sched["next_run_at"] = _compute_next_run(float(sched["interval_hours"])) if sched["enabled"] else None
+            sched["enabled"] = False
+            sched["next_run_at"] = None
             save_admin_state(state)
             self._send_json(HTTPStatus.OK, {"ok": True, "scheduler": sched})
             return
@@ -1356,7 +1429,6 @@ def main() -> int:
 
     load_dotenv_file(REPO_ROOT / ".env")
     _init_runner_from_disk()
-    threading.Thread(target=_scheduler_loop, daemon=True).start()
     server = ThreadingHTTPServer((args.host, args.port), AdminHandler)
     print(f"SarkariIndex Admin Panel running at http://{args.host}:{args.port}/", flush=True)
     try:

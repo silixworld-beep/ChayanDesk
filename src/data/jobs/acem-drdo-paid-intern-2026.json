@@ -1,0 +1,90 @@
+{
+  "slug": "acem-drdo-paid-intern-2026",
+  "sarkariindex_url": "https://sarkariindex.pages.dev/jobs/acem-drdo-paid-intern-2026",
+  "title": "Paid Intern",
+  "organization": "ACEM DRDO",
+  "department": "Science & Defense Research",
+  "government_level": "central",
+  "state_name": null,
+  "location": "Nasik",
+  "qualification_level": "Engineering (B.E./B.Tech)",
+  "total_vacancies": 5,
+  "salary_range": "Rs. 5,000/- Per Month",
+  "salary_min": 5000,
+  "salary_max": null,
+  "pay_level": null,
+  "salary_tier": "up-to-25k",
+  "authority_type": "central",
+  "exam_group_id": null,
+  "application_fee": null,
+  "age_limit": "Below 28 Years",
+  "important_dates": [
+    {
+      "label": "Last date for Application",
+      "date": "11 Dec 2026"
+    },
+    {
+      "label": "Information to Selected Students",
+      "date": "15 Dec 2026"
+    },
+    {
+      "label": "Date of Start for Internship Training",
+      "date": "1 Jan 2027"
+    }
+  ],
+  "application_deadline": "2026-12-11",
+  "posted_date": "2026-11-17",
+  "last_verified_at": "2026-11-30T11:13:48Z",
+  "summary": "Advanced Centre for Energetic Materials (ACEM) under DRDO is inviting applications from eligible undergraduate and postgraduate engineering and science students for a 06-month paid internship program. Interested candidates must submit their applications by speed post latest by 11th December 2026.",
+  "eligibility_bullets": [
+    "Chemical Engineering (CE): Pursuing 7th/8th semester B.E/B.Tech or 1st/2nd year M.Sc/M.Tech with minimum 85% marks or 8.5 CGPA and age below 28 years.",
+    "Mechanical / Armament Engineering / Defence Technology / Production Engineering etc. (ME): Pursuing 7th/8th semester B.E/B.Tech or 1st/2nd year M.Sc/M.Tech with minimum 85% marks or 8.5 CGPA and age below 28 years.",
+    "AI & DS / AI&ML / Data Science / System Engineering etc (AI &DS): Pursuing 7th/8th semester B.E/B.Tech or 1st/2nd year M.Sc/M.Tech with minimum 85% marks or 8.5 CGPA and age below 28 years.",
+    "Chemistry (CHEM): Pursuing 7th/8th semester B.E/B.Tech or 1st/2nd year M.Sc/M.Tech with minimum 85% marks or 8.5 CGPA and age below 28 years."
+  ],
+  "vacancy_breakdown": [
+    {
+      "category": "Chemical Engineering",
+      "vacancies": 1,
+      "eligibility": "Pursuing 7th/8th sem UG or 1st/2nd yr PG in Chemical Engineering with >=85% marks or >=8.5 CGPA",
+      "notes": "Branch Code: CE"
+    },
+    {
+      "category": "Mechanical / Armament Engineering / Defence Technology / Production Engineering etc.",
+      "vacancies": 1,
+      "eligibility": "Pursuing 7th/8th sem UG or 1st/2nd yr PG in Mechanical/Armament/Defence/Production Engg with >=85% marks or >=8.5 CGPA",
+      "notes": "Branch Code: ME"
+    },
+    {
+      "category": "AI &DS / AI&ML / Data Science / System Engineering etc",
+      "vacancies": 1,
+      "eligibility": "Pursuing 7th/8th sem UG or 1st/2nd yr PG in AI&DS/AI&ML/Data Science/System Engg with >=85% marks or >=8.5 CGPA",
+      "notes": "Branch Code: AI &DS"
+    },
+    {
+      "category": "Chemistry",
+      "vacancies": 2,
+      "eligibility": "Pursuing 7th/8th sem UG or 1st/2nd yr PG in Chemistry with >=85% marks or >=8.5 CGPA",
+      "notes": "Branch Code: CHEM"
+    }
+  ],
+  "how_to_apply_steps": [
+    "Check eligibility criteria including academic requirements and age limit.",
+    "Fill out the prescribed application format along with a brief bio-data of less than 300 words.",
+    "Obtain a mandatory request/reference letter from the Principal or Director of the college/institution.",
+    "Send the application by speed post to The General Manager, Advanced Centre for Energetic Materials (ACEM), Ambe Hills, Ojhar, Nashik-422207 (Kind Attn: To HRD Division).",
+    "Clearly mention 'Application for Paid Internship' and the 'Branch Code No' on top of the envelope."
+  ],
+  "official_apply_url": "https://www.drdo.gov.in/",
+  "official_pdf_url": "https://www.drdo.gov.in/drdo/sites/default/files/vacancy/advtACEM17112026.pdf",
+  "important_links": [
+    {
+      "label": "Official Notification PDF",
+      "url": "https://www.drdo.gov.in/drdo/sites/default/files/vacancy/advtACEM17112026.pdf"
+    }
+  ],
+  "source_domain": "drdo.gov.in",
+  "source_url": "https://www.drdo.gov.in/drdo/sites/default/files/vacancy/advtACEM17112026.pdf",
+  "notification_code": "ACEM/HRD/PDINTERN/2027/I",
+  "archived": false
+}

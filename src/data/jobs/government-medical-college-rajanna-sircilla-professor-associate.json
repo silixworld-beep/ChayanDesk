@@ -67,7 +67,7 @@
   "source_domain": "gmcrajannasircilla.org",
   "source_url": "https://gmcrajannasircilla.org/",
   "notification_code": "06/2026",
-  "archived": false,
+  "archived": true,
   "government_level": "state",
   "state_name": "Telangana",
   "salary_min": 100000,
@@ -75,5 +75,6 @@
   "pay_level": null,
   "salary_tier": "70k-1l",
   "authority_type": "teaching",
-  "exam_group_id": null
+  "exam_group_id": null,
+  "archived_at": "2026-11-30T10:51:51Z"
 }

@@ -1,0 +1,84 @@
+{
+  "slug": "railway-recruitment-cell-northern-railway-act-apprentice-2026",
+  "sarkariindex_url": "https://sarkariindex.pages.dev/jobs/railway-recruitment-cell-northern-railway-act-apprentice-2026",
+  "title": "Act Apprentice",
+  "organization": "Railway Recruitment Cell, Northern Railway",
+  "department": "Railways & Transport",
+  "government_level": "central",
+  "state_name": null,
+  "location": "Northern Railway Divisions/Units/Workshops",
+  "qualification_level": "Diploma / ITI",
+  "total_vacancies": 4651,
+  "salary_range": "As per extant rules applicable",
+  "salary_min": null,
+  "salary_max": null,
+  "pay_level": null,
+  "salary_tier": "not-specified",
+  "authority_type": "central",
+  "exam_group_id": null,
+  "application_fee": "Rs. 100/- (No fee for SC/ST/PwBD/Women candidates)",
+  "age_limit": "15 to 24 years as on 11/12/2026",
+  "important_dates": [
+    {
+      "label": "Date and time of opening of Online Application",
+      "date": "11 Nov 2026"
+    },
+    {
+      "label": "Date & time of Closing of Online Application",
+      "date": "11 Dec 2026"
+    },
+    {
+      "label": "Expected Date of Display of Merit",
+      "date": "1 Feb 2027"
+    }
+  ],
+  "application_deadline": "2026-12-11",
+  "posted_date": "2026-11-06",
+  "last_verified_at": "2026-11-30T11:13:51Z",
+  "summary": "Railway Recruitment Cell, Northern Railway invites online applications for the engagement of 4651 Act Apprentices under the Apprentices Act 1961 across various divisions and workshops. Selection is based on merit calculated from the average percentage marks obtained in Matriculation (minimum 50% aggregate) and ITI examinations. The closing date for online applications is 11 December 2026.",
+  "eligibility_bullets": [
+    "Act Apprentice: Must have passed SSC/Matriculation/10th class examination with minimum 50% marks in aggregate and passed ITI in relevant trade issued by NCVT/SCVT recognized by Government of India.",
+    "Age Limit: Candidates should have completed 15 years of age and should not have completed 24 years of age as on 11/12/2026, with upper age relaxation applicable for SC/ST, OBC, PwBD, and Ex-servicemen candidates."
+  ],
+  "vacancy_breakdown": [
+    {
+      "category": "Act Apprentice",
+      "vacancies": 4651,
+      "eligibility": "10th Pass with minimum 50% marks and ITI in relevant trade",
+      "notes": "Training slots distributed across various divisions, units, and workshops over Northern Railway"
+    }
+  ],
+  "how_to_apply_steps": [
+    "Click on the official online application link provided on the RRC website.",
+    "Complete Candidate Registration by entering Name, Father's Name, Community, Category, Mobile number, Email ID, and Date of Birth to receive login credentials.",
+    "Log in to the Candidate Dashboard to fill out the application form.",
+    "Pay the online application fee if applicable and upload required documents including photograph, signature, thumb impression, and certificates.",
+    "Submit the application finally and take a printout of the application and fee payment slip for record."
+  ],
+  "official_apply_url": "https://app.rrcnr.org/",
+  "official_pdf_url": "https://rrcnr.org/downloads/Notification_Act_Appretice_2026.pdf",
+  "important_links": [
+    {
+      "label": "Official Notification PDF",
+      "url": "https://rrcnr.org/downloads/Notification_Act_Appretice_2026.pdf"
+    },
+    {
+      "label": "Online Application Portal",
+      "url": "https://app.rrcnr.org/"
+    }
+  ],
+  "source_domain": "app.rrcnr.org",
+  "source_url": "https://app.rrcnr.org/",
+  "notification_code": "RRC/NR/03/2026/Act Apprentice",
+  "fee_structure": [
+    {
+      "category": "General / OBC",
+      "amount": "Rs. 100/-"
+    },
+    {
+      "category": "SC / ST / PwBD / Women",
+      "amount": "Nil (Exempted)"
+    }
+  ],
+  "archived": false
+}

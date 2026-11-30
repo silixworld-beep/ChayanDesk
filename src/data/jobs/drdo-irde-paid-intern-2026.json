@@ -1,0 +1,83 @@
+{
+  "slug": "drdo-irde-paid-intern-2026",
+  "sarkariindex_url": "https://sarkariindex.pages.dev/jobs/drdo-irde-paid-intern-2026",
+  "title": "Paid Intern",
+  "organization": "DRDO IRDE",
+  "department": "Science & Defense Research",
+  "government_level": "central",
+  "state_name": null,
+  "location": "Dehradun",
+  "qualification_level": "Engineering (B.E./B.Tech)",
+  "total_vacancies": 45,
+  "salary_range": "5,000/- Per Month",
+  "salary_min": 5000,
+  "salary_max": null,
+  "pay_level": null,
+  "salary_tier": "up-to-25k",
+  "authority_type": "central",
+  "exam_group_id": null,
+  "application_fee": null,
+  "age_limit": "Below 28 Years",
+  "important_dates": [
+    {
+      "label": "Last date for receipt of application",
+      "date": "11 Dec 2026"
+    },
+    {
+      "label": "Date of Start for Internship Training",
+      "date": "1 Jan 2027"
+    }
+  ],
+  "application_deadline": "2026-12-11",
+  "posted_date": "2026-11-30",
+  "last_verified_at": "2026-11-30T10:56:44Z",
+  "summary": "Instruments Research and Development Establishment (IRDE), DRDO invites applications for paid internships for a period of six months for undergraduate and postgraduate engineering and science students. Eligible final year students must submit their applications by speed post before 11 Dec 2026.",
+  "eligibility_bullets": [
+    "Paid Intern: Final year students pursuing Graduate/Post Graduate in Engineering and Science, full-time course with 75% & above marks or >= 7.5 CGPA, and age below 28 years."
+  ],
+  "vacancy_breakdown": [
+    {
+      "category": "Electronics/ Electronics & Communication Engineering/ Electronics & Instrumentation (Branch Code: EE)",
+      "vacancies": null,
+      "eligibility": "Final year UG/PG students in relevant discipline with >= 7.5 CGPA",
+      "notes": "Monthly Stipend: Rs. 5,000/-"
+    },
+    {
+      "category": "Mechanical Engineering (Branch Code: ME)",
+      "vacancies": null,
+      "eligibility": "Final year UG/PG students in relevant discipline with >= 7.5 CGPA",
+      "notes": "Monthly Stipend: Rs. 5,000/-"
+    },
+    {
+      "category": "Physics/Applied Optics/Opto-Electronics (Branch Code: PH)",
+      "vacancies": null,
+      "eligibility": "Final year UG/PG students in relevant discipline with >= 7.5 CGPA",
+      "notes": "Monthly Stipend: Rs. 5,000/-"
+    },
+    {
+      "category": "Computer Science & Engineering (Branch Code: CS)",
+      "vacancies": null,
+      "eligibility": "Final year UG/PG students in relevant discipline with >= 7.5 CGPA",
+      "notes": "Monthly Stipend: Rs. 5,000/-"
+    }
+  ],
+  "how_to_apply_steps": [
+    "Ensure eligibility criteria including academic track record of 75% or 7.5 CGPA and age below 28 years are met.",
+    "Fill out the prescribed application format along with a referral letter from the Principal or Director of the college.",
+    "Enclose all mandatory documents including marksheets, Aadhar card copy, and CV.",
+    "Superscribe the envelope with \"Application for Paid Internship\" and mention the specific \"Branch Code No......\".",
+    "Send the application by speed post to the Director, Instruments Research and Development Establishment (IRDE), Defence R&D Organisation, Raipur Road, Dehradun-248008."
+  ],
+  "official_apply_url": "https://www.drdo.gov.in/",
+  "official_pdf_url": "https://www.drdo.gov.in/drdo/sites/default/files/vacancy/advtIRDE30112026.pdf",
+  "important_links": [
+    {
+      "label": "Official Notification PDF",
+      "url": "https://www.drdo.gov.in/drdo/sites/default/files/vacancy/advtIRDE30112026.pdf"
+    }
+  ],
+  "source_domain": "drdo.gov.in",
+  "source_url": "https://www.drdo.gov.in/drdo/sites/default/files/vacancy/advtIRDE30112026.pdf",
+  "notification_code": "IRDE/HRD/PDINTERN/2026/01",
+  "archived": false
+}

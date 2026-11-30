@@ -1,0 +1,61 @@
+{
+  "slug": "ministry-of-electronics-and-information-technology-meity-scientist-b",
+  "sarkariindex_url": "https://sarkariindex.pages.dev/jobs/ministry-of-electronics-and-information-technology-meity-scientist-b",
+  "title": "Scientist ‘B’",
+  "organization": "Ministry of Electronics and Information Technology (MeitY)",
+  "department": "Science & Defense Research",
+  "government_level": "central",
+  "state_name": null,
+  "location": "All India",
+  "qualification_level": "Engineering (B.E./B.Tech)",
+  "total_vacancies": 20,
+  "salary_range": "Level 10 in the Pay Matrix (Rs. 56100- Rs.177500)",
+  "salary_min": 56100,
+  "salary_max": 177500,
+  "pay_level": "Level 10 (7th CPC)",
+  "salary_tier": "45k-70k",
+  "authority_type": "central",
+  "exam_group_id": null,
+  "application_fee": null,
+  "age_limit": "30 years for UR/EWS, 33 years for OBC, 35 years for SC/ST (as on closing date)",
+  "important_dates": [],
+  "application_deadline": "2026-12-31",
+  "posted_date": "2026-11-27",
+  "last_verified_at": "2026-11-30T11:13:36Z",
+  "summary": "The Ministry of Electronics and Information Technology (MeitY) invites online applications for direct recruitment to 20 posts of Scientist ‘B’ under Group ‘A’ Gazetted cadre. Selection is based on valid GATE scores (2024/2025/2026) in Electronics & Communication or Computer Science disciplines, followed by a personal interview.",
+  "eligibility_bullets": [
+    "Scientist ‘B’ (Electronics & Communication Engineering): Master's degree in specified Science disciplines OR Bachelor's degree in Engineering/Technology (minimum 4-year course) in relevant subjects, plus a valid GATE 2024/2025/2026 score in EC.",
+    "Scientist ‘B’ (Computer Science & Information Technology): Master's degree in specified Science/Mathematical/Computational Sciences OR Bachelor's degree in Engineering/Technology (minimum 4-year course) in relevant subjects, plus a valid GATE 2024/2025/2026 score in CS."
+  ],
+  "vacancy_breakdown": [
+    {
+      "category": "Electronics & Communication Engineering (Code: EC)",
+      "vacancies": 10,
+      "eligibility": "Master's in Science/Math/Computational subjects OR 4-year Engineering Degree in relevant discipline + valid GATE (2024/2025/2026) score in EC",
+      "notes": "UR: 05, SC: 02, ST: 01, OBC-NCL: 01, EWS: 01, PwBD: 01 (VH)"
+    },
+    {
+      "category": "Computer Science & Information Technology (Code: CS)",
+      "vacancies": 10,
+      "eligibility": "Master's in Science/Math/Computational subjects OR 4-year Engineering Degree in relevant discipline + valid GATE (2024/2025/2026) score in CS",
+      "notes": "UR: 06, SC: 01, ST: 01, OBC-NCL: 01, EWS: 01, PwBD: 02 (HH, MD)"
+    }
+  ],
+  "how_to_apply_steps": [
+    "Verify eligibility criteria including educational qualifications and valid GATE scores (2024/2025/2026).",
+    "Access the official MeitY online recruitment portal once launched.",
+    "Submit the application online before the closing date."
+  ],
+  "official_apply_url": "https://meity.gov.in/",
+  "official_pdf_url": "https://www.meity.gov.in/static/uploads/2026/11/25f10c47770171bb6677b89ccc1eadf7.pdf",
+  "important_links": [
+    {
+      "label": "Official Notification PDF",
+      "url": "https://www.meity.gov.in/static/uploads/2026/11/25f10c47770171bb6677b89ccc1eadf7.pdf"
+    }
+  ],
+  "source_domain": "meity.gov.in",
+  "source_url": "https://meity.gov.in/",
+  "notification_code": "MeitY/2026/1",
+  "archived": false
+}

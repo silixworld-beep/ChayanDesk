@@ -1,0 +1,98 @@
+{
+  "slug": "drdo-lrde-graduate-apprentice-technician-apprentice-and-trade",
+  "sarkariindex_url": "https://sarkariindex.pages.dev/jobs/drdo-lrde-graduate-apprentice-technician-apprentice-and-trade",
+  "title": "Graduate Apprentice, Technician Apprentice and Trade Apprentice – 105 Posts",
+  "organization": "DRDO LRDE",
+  "department": "Science & Defense Research",
+  "government_level": "central",
+  "state_name": null,
+  "location": "Bengaluru",
+  "qualification_level": "Diploma / ITI",
+  "total_vacancies": 105,
+  "salary_range": "Rs.9,600/- to Rs.12,300/- per month",
+  "salary_min": 9600,
+  "salary_max": 12300,
+  "pay_level": null,
+  "salary_tier": "up-to-25k",
+  "authority_type": "central",
+  "exam_group_id": null,
+  "application_fee": "Free",
+  "age_limit": "Minimum age 18 years as on 01 Dec 2026",
+  "important_dates": [
+    {
+      "label": "Walk-in Interview (Graduate Engineering and Technician Diploma)",
+      "date": "15 Dec 2026"
+    },
+    {
+      "label": "Walk-in Interview (Graduate General and Trade ITI)",
+      "date": "16 Dec 2026"
+    }
+  ],
+  "application_deadline": "2026-12-16",
+  "posted_date": "2026-11-27",
+  "last_verified_at": "2026-11-30T11:13:36Z",
+  "summary": "Electronics and Radar Development Establishment (LRDE), Bengaluru under DRDO is inviting eligible Indian nationals for walk-in interviews to engage 105 apprentice trainees under the Apprentices Act, 1961 for FY 2026-27. Candidates must be registered on the NATS or NAPS portal and meet the educational and age requirements for the respective discipline.",
+  "eligibility_bullets": [
+    "Graduate Apprentice (Engineering): A Degree in engineering or technology granted by a statutory University or institution.",
+    "Graduate Apprentice (General): A Degree in B.Com, BBA, B.Sc, BCA, or B.Lib.Sc granted by a statutory University.",
+    "Technician Apprentice (Diploma): A Diploma in engineering or technology or equivalent qualification granted by a State Board of Technical Education.",
+    "Trade Apprentice (ITI): Candidates who have passed out of ITI with a valid certificate issued by NCVT in the respective trade."
+  ],
+  "vacancy_breakdown": [
+    {
+      "category": "Graduate Apprentice (Engineering)",
+      "vacancies": 43,
+      "eligibility": "Degree in Engineering/Technology",
+      "notes": "Stipend Rs.12,300/- per month"
+    },
+    {
+      "category": "Graduate Apprentice (General)",
+      "vacancies": 26,
+      "eligibility": "Degree (B.Com / BBA / B.Sc / BCA / B.Lib.Sc)",
+      "notes": "Stipend Rs.12,300/- per month"
+    },
+    {
+      "category": "Technician Apprentice (Engineering Diploma)",
+      "vacancies": 16,
+      "eligibility": "Diploma in Engineering/Technology",
+      "notes": "Stipend Rs.10,900/- per month"
+    },
+    {
+      "category": "Trade Apprentice (ITI)",
+      "vacancies": 20,
+      "eligibility": "ITI with valid NCVT certificate",
+      "notes": "Stipend Rs.9,600/- per month"
+    }
+  ],
+  "how_to_apply_steps": [
+    "Register on the NATS portal (nats.education.gov.in) or NAPS portal (apprenticeshipindia.gov.in) depending on the category.",
+    "Attend the walk-in interview on the specified date with required original documents and self-attested copies.",
+    "Bring NATS/NAPS profile printout, 10th and qualifying mark sheets/certificates, Aadhaar card, caste certificate (if applicable), photographs, and an Aadhaar-seeded bank passbook."
+  ],
+  "official_apply_url": "https://nats.education.gov.in/",
+  "official_pdf_url": "https://www.drdo.gov.in/drdo/sites/default/files/vacancy/advtLRDE26112026.pdf",
+  "important_links": [
+    {
+      "label": "Official Notification PDF",
+      "url": "https://www.drdo.gov.in/drdo/sites/default/files/vacancy/advtLRDE26112026.pdf"
+    },
+    {
+      "label": "NATS Portal",
+      "url": "https://nats.education.gov.in/"
+    },
+    {
+      "label": "NAPS Portal",
+      "url": "https://www.apprenticeshipindia.gov.in/"
+    }
+  ],
+  "source_domain": "nats.education.gov.in",
+  "source_url": "https://www.drdo.gov.in/drdo/sites/default/files/vacancy/advtLRDE26112026.pdf",
+  "notification_code": "LRDE/APP-TRG/2026-27/W-1",
+  "fee_structure": [
+    {
+      "category": "All Candidates",
+      "amount": "0"
+    }
+  ],
+  "archived": false
+}

@@ -381,6 +381,7 @@
             </div>
           </div>
           <div class="top-actions">
+            <a href="/publish" class="btn btn-primary" style="text-decoration:none">Publish Live &rarr;</a>
             <a href="/keys" class="btn">Gemini Keys &amp; Limits &rarr;</a>
             <button id="enable-desktop-alerts-btn" type="button" class="btn">Enable Desktop Alerts</button>
             <a href="http://localhost:4321/" target="_blank" rel="noopener" class="btn">Open Public Site &rarr;</a>
@@ -388,7 +389,7 @@
         </div>
 
         <nav class="tabs" aria-label="Admin Tabs">
-          <button class="tab-btn active" data-tab="runner">Pipeline &amp; Scheduler</button>
+          <button class="tab-btn active" data-tab="runner">Pipeline Runner</button>
           <button class="tab-btn" data-tab="pending">
             Pending PDFs <span id="tab-badge-pending" class="badge">0</span>
           </button>
@@ -461,15 +462,14 @@
         </a>
       </section>
 
-      <!-- TAB 1: RUNNER & SCHEDULER -->
+      <!-- TAB 1: MANUAL PIPELINE RUNNER -->
       <section id="tab-runner" class="tab-panel">
-        <div class="grid-2">
-          <div class="card">
-            <div class="card-head">
-              <h2 class="card-title">Manual Script Execution</h2>
-              <span class="mono" style="font-size:11px;color:var(--ink-2)">scripts/fetch_jobs.py</span>
-            </div>
-            <div class="card-body" style="display:flex;flex-direction:column;gap:12px;">
+        <div class="card">
+          <div class="card-head">
+            <h2 class="card-title">Manual Script Execution</h2>
+            <span class="mono" style="font-size:11px;color:var(--ink-2)">Manual Admin Control Only &middot; scripts/fetch_jobs.py</span>
+          </div>
+          <div class="card-body" style="display:flex;flex-direction:column;gap:12px;">
               <div class="form-grid">
                 <div>
                   <label for="run-source">Target Source</label>
@@ -537,47 +537,6 @@
                 </div>
                 <div id="run-log-box" class="log-box">Ready. Click "Run Collector Script Now" to start.</div>
               </div>
-            </div>
-          </div>
-
-          <div class="card">
-            <div class="card-head">
-              <h2 class="card-title">Automatic Scheduler</h2>
-              <span class="mono" style="font-size:11px;color:var(--ink-2)">GitHub Cron: 06:00 UTC + Local Timer</span>
-            </div>
-            <div class="card-body" style="display:flex;flex-direction:column;gap:12px;">
-              <label class="check-row" style="text-transform:none;font-weight:600;">
-                <input id="sched-enabled" type="checkbox" />
-                Enable Local Automatic Background Runs (while Admin Server is running)
-              </label>
-              <div class="form-grid">
-                <div>
-                  <label for="sched-interval">Run Every (Hours)</label>
-                  <input id="sched-interval" type="number" min="1" max="168" value="12" />
-                </div>
-                <div>
-                  <label for="sched-limit">Limit Per Source</label>
-                  <input id="sched-limit" type="number" min="1" max="100" value="15" />
-                </div>
-              </div>
-              <div>
-                <label for="sched-source">Scheduled Source Scope</label>
-                <select id="sched-source">
-                  <option value="">All Enabled Sources</option>
-                </select>
-              </div>
-              <label class="check-row" style="text-transform:none;font-weight:500;">
-                <input id="sched-stage" type="checkbox" checked />
-                Stage scheduled extractions into Review Queue (notify admin before publishing)
-              </label>
-              <div style="background:var(--canvas);border:1px solid var(--border);padding:10px;border-radius:3px;font-size:12px;">
-                <div>Last Auto Run: <span id="sched-last" class="mono tabular">—</span></div>
-                <div>Next Auto Run: <span id="sched-next" class="mono tabular">—</span></div>
-              </div>
-              <div class="row-actions">
-                <button id="btn-save-sched" type="button" class="btn btn-primary">Save Auto-Scheduler</button>
-              </div>
-            </div>
           </div>
         </div>
 
@@ -1207,15 +1166,11 @@
           banner.classList.add('hidden');
         }
 
-        // Populate source dropdowns if empty
+        // Populate source dropdown if empty
         const runSel = document.getElementById('run-source');
-        const schedSel = document.getElementById('sched-source');
         if (runSel.options.length <= 1) {
           (ov.sources || []).forEach((s) => {
-            const opt1 = new Option(`${s.id} (${s.type})`, s.id);
-            const opt2 = new Option(`${s.id} (${s.type})`, s.id);
-            runSel.add(opt1);
-            schedSel.add(opt2);
+            runSel.add(new Option(`${s.id} (${s.type})`, s.id));
           });
         }
 
@@ -1228,16 +1183,6 @@
         state.admissionPortals = ov.admission_portals || [];
         populateAdmissionPortalDropdown(document.getElementById('run-portal-search')?.value || '');
         toggleRunnerScopeUI();
-
-        // Scheduler fields
-        const sc = ov.scheduler || {};
-        document.getElementById('sched-enabled').checked = !!sc.enabled;
-        document.getElementById('sched-interval').value = sc.interval_hours || 12;
-        document.getElementById('sched-limit').value = sc.limit || 15;
-        document.getElementById('sched-source').value = sc.source || '';
-        document.getElementById('sched-stage').checked = sc.stage_for_review !== false;
-        document.getElementById('sched-last').textContent = sc.last_run_at || 'Never';
-        document.getElementById('sched-next').textContent = sc.next_run_at || 'Disabled';
 
         updateRunnerUI(ov.runner);
       }
@@ -2233,23 +2178,6 @@
       });
 
       document.getElementById('btn-refresh-status').addEventListener('click', pollStatus);
-
-      document.getElementById('btn-save-sched').addEventListener('click', async () => {
-        try {
-          await api('/api/scheduler', {
-            method: 'POST',
-            body: JSON.stringify({
-              enabled: document.getElementById('sched-enabled').checked,
-              interval_hours: Number(document.getElementById('sched-interval').value || 12),
-              limit: Number(document.getElementById('sched-limit').value || 15),
-              source: document.getElementById('sched-source').value,
-              stage_for_review: document.getElementById('sched-stage').checked,
-            }),
-          });
-          showToast('Auto-scheduler settings saved.');
-          loadAll();
-        } catch (e) { showToast(e.message, true); }
-      });
 
       document.getElementById('btn-upload-custom-pdf').addEventListener('click', async () => {
         const fileEl = document.getElementById('custom-pdf-file');
